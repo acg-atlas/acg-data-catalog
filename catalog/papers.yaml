@@ -103082,4 +103082,2193 @@
   taxa: Coleoptera
   themes: Geology & volcanology
   added: '2026-12-01'
+- id: 10.1007/s10750-026-06473-9
+  doi: 10.1007/s10750-026-06473-9
+  openalex_id: W7242137394
+  review: pending
+  title: Regional contrasts in the response of cryptobenthic reef fishes to habitat
+    complexity in the Eastern Tropical Pacific
+  year: 2026
+  venue: Hydrobiologia
+  authors: Luis Manuel Jáquez-Domínguez; Luis E. Calderón‐Aguilera; Rafael Andrés
+    Cabral Tena; Rodrigo Daniel Chiriboga Ortega; Arturo Angulo; Omár Domínguez‐Domínguez;
+    Omar Valencia‐Méndez
+  type: article
+  language: en
+  is_oa: false
+  found_by: openalex_core; openalex_fulltext
+  relevance: likely
+  relevance_reason: found by openalex_core; openalex_fulltext
+  sectors: ''
+  taxa: Actinopterygii
+  added: '2026-12-08'
+- id: 10.1111/gcb.71219
+  doi: 10.1111/gcb.71219
+  openalex_id: W7244556166
+  review: pending
+  title: Leaf Photosynthetic, Structural, and Nutrient Trait Variation in Tropical
+    Forest Trees Exposed to Long‐Term Naturally Elevated CO 2
+  year: 2026
+  venue: Global Change Biology
+  authors: Gaku Yokoyama; Joshua B. Fisher; Gabriela Shirkey; Ashley Agatep; Manuel
+    E. Camacho; Gabriella R. Dauber; Christopher E. Doughty; Javier F. Espeleta; Holland
+    Hatch; Christine S. O’Connell; Alexandria Lynn Pivovaroff; Sally van Riper; César
+    Terrer; Jose D. Vargas Murillo; Cassandra A. Zalman; Gregory R. Goldsmith
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/gcb.71219
+  found_by: openalex_core; openalex_fulltext
+  relevance: likely
+  relevance_reason: names Rincon de la Vieja; found by openalex_core; openalex_fulltext
+  sectors: Rincón de la Vieja
+  taxa: Plantae
+  themes: Populations & communities; Ecosystem processes
+  added: '2026-12-08'
+- id: W3199998554
+  openalex_id: W3199998554
+  review: excluded
+  title: Middle Holocene tempestite from San José island, Área de Conservación Guanacaste,
+    Costa Rica
+  year: 2020
+  venue: Americanae (AECID Library)
+  authors: Teresita Aguilar A.; Percy Denyer; Sandra Arredondo
+  type: article
+  language: en
+  is_oa: false
+  found_by: openalex_core; openalex_fulltext
+  relevance: likely
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; names Area de Conservacion
+    Guanacaste; found by openalex_core; openalex_fulltext'
+  sectors: ''
+  taxa: Mollusca; Porifera; Bryozoa
+  themes: Climate & environmental change
+  added: '2026-12-08'
+- id: W3165151285
+  openalex_id: W3165151285
+  review: excluded
+  title: Las erupciones relevantes del Rincón de la Vieja en los últimos 6000 años
+    basado en tefrocronoestratigrafía sobre su flanco SW
+  year: 2020
+  venue: LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones
+    Científicas)
+  authors: Irene Aguilar; Guillermo E. Alvarado
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://revistas.ucr.ac.cr/index.php/geologica/article/download/43403/44025
+  found_by: openalex_core; openalex_fulltext
+  relevance: likely
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; names Rincon de la
+    Vieja; found by openalex_core; openalex_fulltext'
+  sectors: Rincón de la Vieja
+  themes: Conservation, management & people; Geology & volcanology
+  added: '2026-12-08'
+- id: W3012972816
+  openalex_id: W3012972816
+  review: excluded
+  title: 'El condrito carbonáceo Aguas Zarcas: bólido, caída y recuperación de un
+    meteorito extraordinario del tipo CM2'
+  year: 2019
+  venue: Revista Geológica de América Central
+  authors: Oscar H. Lücke; Pilar Madrigal; Gerardo J. Soto
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://revistas.ucr.ac.cr/index.php/geologica/article/download/40085/41128
+  found_by: openalex_core
+  relevance: likely
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; sector Santa Rosa;
+    found by openalex_core'
+  sectors: Santa Rosa
+  themes: Natural history & behavior; Ecosystem processes; Climate & environmental
+    change
+  added: '2026-12-08'
+- id: W7245602265
+  openalex_id: W7245602265
+  review: pending
+  title: 'Discovery of the oldest fossils of Panama: Early Cretaceous radiolarians
+    from Miocene conglomerate in the Canal Zone'
+  year: 2017
+  venue: CROSBI - Croatian Scientific Bibliography (CroRIS)
+  authors: Duje Kukoč; David Buchs; Peter Baumgartner; Roberto Miranda; Derek Irving
+  type: conference-paper
+  language: en
+  is_oa: false
+  found_by: openalex_core
+  relevance: likely
+  relevance_reason: sector Santa Rosa; found by openalex_core
+  sectors: Santa Rosa
+  themes: Populations & communities; Geology & volcanology
+  added: '2026-12-08'
+- id: W7212974210
+  openalex_id: W7212974210
+  review: excluded
+  title: Cuadernos de Antropología Social Nº 45
+  year: 2017
+  venue: Cuadernos de antropología social
+  authors: ., .
+  type: book-review
+  language: es
+  is_oa: true
+  oa_url: https://revistascientificas.filo.uba.ar/index.php/CAS/article/view/3802
+  found_by: openalex_core
+  relevance: likely
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; sector Santa Rosa;
+    found by openalex_core'
+  sectors: Santa Rosa
+  themes: Natural history & behavior
+  added: '2026-12-08'
+- id: W2591990208
+  openalex_id: W2591990208
+  review: excluded
+  title: La Campaña Nacional 1856-1857 y La Construcción del Estado Nación
+  year: 2016
+  venue: LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones
+    Científicas)
+  authors: Carmen María Fallas Santana
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://archivo.revistas.ucr.ac.cr/index.php/estudios/article/download/24050/24183
+  found_by: openalex_core
+  relevance: likely
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; sector Santa Rosa;
+    found by openalex_core'
+  sectors: Santa Rosa
+  themes: Populations & communities
+  added: '2026-12-08'
+- id: W1883198337
+  openalex_id: W1883198337
+  review: excluded
+  title: Joaquín García Monge y el amor a la libertad (Libro bilingüe de Cristóbal
+    Montoya, Maritza Monge y Olman Bolaños. Edición de los autores. 2003)
+  year: 2013
+  venue: Revista Comunicación
+  authors: Adriano Corrales Arias
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://revistas.tec.ac.cr/index.php/comunicacion/article/view/1001
+  found_by: openalex_core
+  relevance: likely
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; sector Maritza; found
+    by openalex_core'
+  sectors: Maritza
+  themes: Conservation, management & people
+  added: '2026-12-08'
+- id: W3088437167
+  openalex_id: W3088437167
+  review: excluded
+  title: MODELACIÓN DEL MANEJO SILVICULTURAL EN EL CRECIMIENTO DEL BOSQUE SECO TROPICAL,
+    COSTA RICA
+  year: 2005
+  authors: Víctor Meza
+  type: article
+  language: es
+  is_oa: false
+  found_by: openalex_core; openalex_fulltext
+  relevance: likely
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; names Area de Conservacion
+    Guanacaste; found by openalex_core; openalex_fulltext'
+  sectors: ''
+  taxa: Plantae
+  themes: Conservation, management & people
+  added: '2026-12-08'
+- id: W2773078311
+  openalex_id: W2773078311
+  review: excluded
+  title: Comunidades coralinas y arrecifes del Área de Conservación Guanacaste, Costa
+    Rica
+  year: 1996
+  venue: Revista de Biología Tropical
+  authors: Jorge Cotés
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://revistas.ucr.ac.cr/index.php/rbt/article/view/30925
+  found_by: openalex_core; openalex_fulltext
+  relevance: likely
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; names Area de Conservacion
+    Guanacaste; sector Murcielago, Murciélago; found by openalex_core; openalex_fulltext'
+  sectors: Marino; Murciélago
+  taxa: Cnidaria
+  themes: Populations & communities
+  added: '2026-12-08'
+- id: W7242659241
+  openalex_id: W7242659241
+  review: pending
+  title: Soil mapping on the Pleistocene ignimbritic Bagaces Formation, Guanacaste,
+    Costa Rica
+  year: 1995
+  venue: Research Repository (Delft University of Technology)
+  authors: A.F. Winters
+  type: report
+  language: en
+  is_oa: false
+  found_by: openalex_core; openalex_fulltext
+  relevance: likely
+  relevance_reason: names Parque Nacional Santa Rosa; sector Santa Rosa, Horizontes;
+    found by openalex_core; openalex_fulltext
+  sectors: Santa Rosa; Horizontes
+  themes: Ecosystem processes; Geology & volcanology
+  added: '2026-12-08'
+- id: 10.5281/zenodo.20432883
+  doi: 10.5281/zenodo.20432883
+  openalex_id: W7163048876
+  review: excluded
+  title: 'Primer registro de Opisthoxia amabilis (Cramer, 1777) (Lepidoptera: Geometridae:
+    Ennominae) en el estado de Tabasco, México'
+  year: 2026
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  authors: Saúl Sánchez Soto; Leonides Córdova-Ballona
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://zenodo.org/records/20432884/files/419-Ennominae-Mexico.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Lepidoptera
+  themes: Taxonomy & systematics
+  added: '2026-12-08'
+- id: 10.1002/hyp.70448
+  doi: 10.1002/hyp.70448
+  openalex_id: W7134162913
+  review: pending
+  title: Global Comparison of Aqueous Geochemistry and Dissolved H 2 / CH 4 in Continental
+    Low Temperature Serpentinization–Influenced Environments
+  year: 2026
+  venue: Hydrological Processes
+  authors: Alexandra May; Ricardo Sánchez‐Murillo; Matthew O. Schrenk; Esteban Gazel;
+    J. Maarten de Moor; Christian Birkel; Xiaoqiang Li; Danelle Carr; María Marta
+    Chavarría
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hyp.70448
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  themes: Ecosystem processes; Geology & volcanology
+  added: '2026-12-08'
+- id: 10.3390/taxonomy6040076
+  doi: 10.3390/taxonomy6040076
+  openalex_id: W7242453890
+  review: excluded
+  title: 'A New Species of Microplitis Förster, 1863 (Hymenoptera: Braconidae: Microgastrinae)
+    from Southern China, Based on Morphological and Molecular Evidence'
+  year: 2026
+  venue: Taxonomy
+  authors: Caihong Zhang; Xiaojiao Zhang; Xiangzeng Xu; Xue Li; Yongfang Wang; Qinlin
+    Deng; Shide Gao
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://www.mdpi.com/2673-6500/6/4/76/pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Hymenoptera
+  themes: Taxonomy & systematics
+  added: '2026-12-08'
+- id: 10.3390/insects17121270
+  doi: 10.3390/insects17121270
+  openalex_id: W7242637664
+  review: excluded
+  title: New Larval Chaetotaxy and Host-Parasitoid Associations of Moca monocosma,
+    with the First Voucher-Supported Record of the Family Immidae (Lepidoptera) from
+    Korea
+  year: 2026
+  venue: Insects
+  authors: Sang-Yoon Kim; Duk‐Young Park; 양재관; Seunghwan Lee
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://www.mdpi.com/2075-4450/17/12/1270/pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Lepidoptera
+  themes: Species interactions
+  added: '2026-12-08'
+- id: 10.29374/2527-2179.bjvm008426
+  doi: 10.29374/2527-2179.bjvm008426
+  openalex_id: W7241962295
+  review: excluded
+  title: 'Helminths of Cairina moschata domestica: diversity and infection sites based
+    on a literature review'
+  year: 2026
+  venue: Brazilian Journal of Veterinary Medicine/Revista Brasileira de Medicina Veterinária
+  authors: Elaine Lopes de Carvalho; Lucas Araújo Ferreira; Ricardo Luís Sousa Santana;
+    Elane Guerreiro Giese
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://bjvm.org.br/BJVM/article/download/1482/1721
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Aves
+  themes: Taxonomy & systematics; Species interactions; Populations & communities
+  added: '2026-12-08'
+- id: 10.3854/crm.5.137.angustipons.v1.2026
+  doi: 10.3854/crm.5.137.angustipons.v1.2026
+  openalex_id: W7170152805
+  review: excluded
+  title: Kinosternon angustipons Legler 1965 – Narrow-Bridged Mud Turtle, Tortuga
+    Pequeña, Tortuga Fantasma, Pecho Quebrado, Pecho en Cruz
+  year: 2026
+  venue: Chelonian research monographs
+  authors: Eric C. Munscher; Rafael Arturo Acuña Mesén; Andriws E. Bello-Suazo; Nicol
+    Azcona-Orellana; Rafael Acuña Castillo; Russell A. Mittermeier; Andrew D. Walde;
+    Anders G. J. Rhodin
+  type: book-chapter
+  is_oa: true
+  oa_url: https://iucn-tftsg.org/wp-content/uploads/file/Accounts2/crm.5.137.angustipons.v1.2026.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Reptilia
+  added: '2026-12-08'
+- id: 10.5281/zenodo.20500226
+  doi: 10.5281/zenodo.20500226
+  openalex_id: W7163907668
+  review: excluded
+  title: APORTES SOBRE POLILLAS (LEPIDOPTERA) EN LOS ESTADOS FALCÓN Y MÉRIDA, VENEZUELA.
+    IV. MACROGLOSSINAE, SPHINGINAE (SPHINGIDAE)
+  year: 2026
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  authors: DALMIRO CAZORLA; Maritza Alarcón; Sonia Araujo
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://zenodo.org/records/20500227/files/422-Sphingidae-Venezuela.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Lepidoptera
+  themes: Taxonomy & systematics
+  added: '2026-12-08'
+- id: 10.4289/0013-8797.128.4.663
+  doi: 10.4289/0013-8797.128.4.663
+  openalex_id: W7241580113
+  review: excluded
+  title: 'First Host Records for the Tortricid Genus Zacorisca Meyrick (Lepidoptera:
+    Tortricidae: Archipini), with Comments on Host Fidelity, Mimetic Coloration and
+    Female Corethrogyne Scales'
+  year: 2026
+  venue: Proceedings of the Entomological Society of Washington
+  authors: John W. Brown; Scott E. Miller
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://bioone.org/journals/proceedings-of-the-entomological-society-of-washington/volume-128/issue-4/0013-8797.128.4.663/First-Host-Records-for-the-Tortricid-Genus-Zacorisca-Meyrick-Lepidoptera/10.4289/0013-8797.128.4.663.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Lepidoptera
+  themes: Taxonomy & systematics
+  added: '2026-12-08'
+- id: 10.5281/zenodo.24496898
+  doi: 10.5281/zenodo.24496898
+  openalex_id: W7239374032
+  review: excluded
+  title: 'Sin qPCR previa no se secuencia: el umbral de 10.000 copias/µL'
+  year: 2026
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  authors: Julián Andrés Jaramillo Ospina; Lucas Mateo Tabares Franco; Juan Carlos
+    Velásquez Franco
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://zenodo.org/records/24496899/files/articulo-05-qpcr-umbral.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Hymenoptera; Microorganisms
+  themes: Taxonomy & systematics
+  added: '2026-12-08'
+- id: 10.5281/zenodo.24496992
+  doi: 10.5281/zenodo.24496992
+  openalex_id: W7239404975
+  review: excluded
+  title: A 16S profile of faeces is not a resident microbiome
+  year: 2026
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  authors: Julián Andrés Jaramillo Ospina; Lucas Mateo Tabares Franco; Juan Carlos
+    Velásquez Franco
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://zenodo.org/records/24496993/files/articulo-06-heces-residente.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Microorganisms
+  themes: Taxonomy & systematics
+  added: '2026-12-08'
+- id: 10.52794/hujpharm.1932899
+  doi: 10.52794/hujpharm.1932899
+  openalex_id: W7242010416
+  review: excluded
+  title: Evaluation of the Carotenoid and Phycocyanin Profiles and Bioactive Properties
+    of Four Cyanobacteria Strains Isolated from Geothermal Aquatic Systems in Türkiye
+  year: 2026
+  venue: Hacettepe University Journal of the Faculty of Pharmacy
+  authors: Merve Şensoy; Zeynep Ozlem Dogan; Zeliha Demirel; Süleyman Yur; Fatih Göğer;
+    Meltem Conk Dalay; İclal Saraçoğlu
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://dergipark.org.tr/en/download/article-file/5925270
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Microorganisms
+  themes: Species interactions; Ecosystem processes; Geology & volcanology
+  added: '2026-12-08'
+- id: 10.1002/ece3.73337
+  doi: 10.1002/ece3.73337
+  openalex_id: W7143301273
+  review: pending
+  title: Moth Communities Are More Diverse in the Understory Than in the Canopy of
+    a Tropical Lowland Rainforest in NW Ecuador
+  year: 2026
+  venue: Ecology and Evolution
+  authors: Dennis Böttger; Ugo Mendez Diniz; Alexander Keller; Sara D. Leonhardt;
+    Gunnar Brehm
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.73337
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Lepidoptera
+  themes: Species interactions; Populations & communities; Ecosystem processes
+  added: '2026-12-08'
+- id: 10.5281/zenodo.19473020
+  doi: 10.5281/zenodo.19473020
+  openalex_id: W7152001340
+  review: excluded
+  title: 'Non-biting midge (Diptera: Chironomidae) diversity in the University of
+    the Philippines Diliman, Quezon City including the description and DNA barcoding
+    of a new species Kiefferulus dilimanensis sp. nov. and four new records'
+  year: 2026
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  authors: Hazel Anne C. Endico; Hyo Jeong Kang; Christine Jewel C. Uy-Yabut
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://zenodo.org/records/19473021/files/Non-biting%20midge.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Diptera
+  themes: Taxonomy & systematics; Populations & communities
+  added: '2026-12-08'
+- id: 10.46380/ecotemas-2026-3-103
+  doi: 10.46380/ecotemas-2026-3-103
+  openalex_id: W7242336242
+  review: excluded
+  title: Actividades realizadas
+  year: 2026
+  venue: Revista Multidisciplinaria de Ciencias Ambientales Ecotemas
+  authors: Yordanis Gerardo Puerta de Armas; Luis Alberto Sánchez Alfaro
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://ecotemas.net/index.php/revista/article/download/103/242
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  themes: Conservation, management & people
+  added: '2026-12-08'
+- id: 10.31417/irecitecifam.v21.794
+  doi: 10.31417/irecitecifam.v21.794
+  openalex_id: W7241981950
+  review: excluded
+  title: 'NEW DISTRIBUTION DATA AND CONTRIBUTION TO THE KNOWLEDGE OF Agaricomycetes
+    (Fungi: Basidiomycota) FOR THE STATE OF AMAZONAS, BRAZIL'
+  year: 2026
+  venue: Igapó
+  authors: Douglas de Moraes Couceiro; Marcos Diones Ferreira Santana; Ana Tana Rosas
+    Nascimento Ferreira; Albejamere Pereira de Castro; Afonso Duarte Leão de Souza;
+    Spartaco Astolfi Filho; Antônia Queiroz Lima de Souza
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://igapo.ifam.edu.br/index.php/igapo/article/download/794/794_vol21n012026
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Aves; Fungi
+  themes: Species interactions; Populations & communities
+  added: '2026-12-08'
+- id: 10.5281/zenodo.20418849
+  doi: 10.5281/zenodo.20418849
+  openalex_id: W7162797120
+  review: excluded
+  title: APORTES SOBRE POLILLAS (LEPIDOPTERA) EN LOS ESTADOS FALCÓN Y MÉRIDA, VENEZUELA.
+    III. ENNOMINAE (GEOMETRIDAE)
+  year: 2026
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  authors: DALMIRO CAZORLA; Maritza Alarcón; Sonia Araujo
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://zenodo.org/records/20418850/files/418-Ennominae-Venezuela.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Lepidoptera
+  themes: Taxonomy & systematics
+  added: '2026-12-08'
+- id: 10.1029/2025gc012442
+  doi: 10.1029/2025gc012442
+  openalex_id: W7160929593
+  review: pending
+  title: 'Tectonics and Sliver Motion in Costa Rica: Strain Partitioning Constrained
+    by GNSS Velocities Data'
+  year: 2026
+  venue: Geochemistry Geophysics Geosystems
+  authors: Pierre Boymond; Cyril Muller; Marino Protti; Esteban J. Chaves
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2025GC012442
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  themes: Geology & volcanology
+  added: '2026-12-08'
+- id: 10.5281/zenodo.24141622
+  doi: 10.5281/zenodo.24141622
+  openalex_id: W7225794695
+  review: excluded
+  title: 'Zusammenfassung und Textauswahl aus dem Sammelband des 2. Jahrgangs 2020
+    des E-Reader: Gruppe Messel. Schriften zur Herleitung einer antibiologistischen
+    Tiersoziologie'
+  year: 2026
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  authors: Edition Farangis; Lothar Yegane Arani; Gita Marta Yegane Arani
+  type: article
+  language: de
+  is_oa: true
+  oa_url: https://zenodo.org/records/24141623/files/e-reader_gruppe_messel_2026_14.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  themes: Natural history & behavior
+  added: '2026-12-08'
+- id: 10.1002/ppp3.70203
+  doi: 10.1002/ppp3.70203
+  openalex_id: W7144267268
+  review: pending
+  title: 'Exploring Costa Rica''s fungal trends: Insights from digitized specimens'
+  year: 2026
+  venue: Plants People Planet
+  authors: Melissa Mardones; Julieta Carranza; Carlos Rojas
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ppp3.70203
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Fungi
+  themes: Populations & communities; Ecosystem processes; Conservation, management
+    & people
+  added: '2026-12-08'
+- id: 10.3390/d18080500
+  doi: 10.3390/d18080500
+  openalex_id: W7203925345
+  review: excluded
+  title: 'Doomed to Isolation or Just Exploiting Spatial Benefits? A Global Review
+    of the Galapagos Shark Carcharhinus galapagensis (Snodgrass & Heller, 1905) (Pisces:
+    Carcharhinidae), a Species with a Widespread but Fragmented Distribution'
+  year: 2026
+  venue: Diversity
+  authors: Peter Gausmann
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://www.mdpi.com/1424-2818/18/8/500/pdf?version=1787322805
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Chondrichthyes; Plantae
+  themes: Evolution & genetics; Populations & communities; Climate & environmental
+    change
+  added: '2026-12-08'
+- id: 10.11606/t.41.2026.tde-08092026-191555
+  doi: 10.11606/t.41.2026.tde-08092026-191555
+  openalex_id: W7211945579
+  review: excluded
+  title: 'Escolher, disputar, colonizar: seleção sexual e cuidado parental em opiliões'
+  year: 2026
+  venue: Digital Library of Theses and Dissertations  (Universidade de São Paulo)
+  authors: Laís Aline Grossel
+  type: dissertation
+  language: pt
+  is_oa: true
+  oa_url: https://teses.usp.br/teses/disponiveis/41/41133/tde-08092026-191555/publico/Lais_Grossel.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Insecta; Arachnida
+  themes: Evolution & genetics
+  added: '2026-12-08'
+- id: 10.5281/zenodo.17845384
+  doi: 10.5281/zenodo.17845384
+  openalex_id: W7110041277
+  review: pending
+  title: 'SPECIES IDENTIFICATION AND BIODIVERSITY ASSESSMENT THROUGH DNA BARCODING:
+    A CASE STUDY OF BUTTERFLY'
+  year: 2025
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  authors: Faisal, Rushda; Khalid, Monowar Alam
+  type: book-chapter
+  language: en
+  is_oa: true
+  oa_url: https://zenodo.org/records/17845385/files/611-617%20makhalid.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Lepidoptera
+  themes: Taxonomy & systematics; Populations & communities; Conservation, management
+    & people
+  added: '2026-12-08'
+- id: 10.5281/zenodo.17860766
+  doi: 10.5281/zenodo.17860766
+  openalex_id: W7116380954
+  review: pending
+  title: 'Shadow and Glass: Black vein, hyaline intervein Geometridae of Central America'
+  year: 2025
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  authors: Tanner Alex Matson; Winnie Hallwachs; Daniel H. Janzen
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://zenodo.org/records/17860767/files/TropLepRes35_2_Matson.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Lepidoptera
+  themes: Taxonomy & systematics
+  added: '2026-12-08'
+- id: 10.5281/zenodo.17860824
+  doi: 10.5281/zenodo.17860824
+  openalex_id: W7116372001
+  review: excluded
+  title: 'First description of the later immature stages of Orthos hyalinus (Bell,
+    1930) (Hesperiinae: Hesperiini: Carystina)'
+  year: 2025
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  authors: Ayane Suênia-Bastos; Suianne Oliveira dos Santos Cajé; Adalberto Dantas
+    de Medeiros; Emanoel Pereira Gualberto; Jefferson Duarte-de-Mélo; Joshua Pablo
+    Cavalcanti; Olaf Hermann Hendrik Mielke
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://zenodo.org/records/17860825/files/TropLepRes35_2_Suenia-Bastos.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Lepidoptera
+  themes: Taxonomy & systematics; Natural history & behavior
+  added: '2026-12-08'
+- id: 10.1590/1519-6984.289666
+  doi: 10.1590/1519-6984.289666
+  openalex_id: W4409080322
+  review: excluded
+  title: 'Megalopyge lanata (Stoll, 1780) (Lepidoptera: Megalopygidae): first record
+    of injury to Byrsonima crassifolia (L.) Kunth (Malpighiaceae) in Brazil'
+  year: 2025
+  venue: Brazilian Journal of Biology
+  authors: Rodrigo Almeida PINHEIRO; Maria Jéssica dos Santos Cabral; Lucas Fernandes
+    Silva; V. T. S. Aguilar; O. R. Santos; E. V. H. Marques; Samuel Cunha Oliveira
+    Giordani; Claudimary Bispo dos Santos; José Cola Zanúncio; Marcus Alvarenga Soares
+  type: editorial
+  language: es
+  is_oa: true
+  oa_url: https://www.scielo.br/scielo.php?script=sci_pdf&pid=S1519-69842025000100803&tlng=en
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: not a research paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Lepidoptera
+  themes: Taxonomy & systematics
+  added: '2026-12-08'
+- id: 10.5281/zenodo.20336412
+  doi: 10.5281/zenodo.20336412
+  openalex_id: W7162093379
+  review: excluded
+  title: 'A battLe of aRMies: Massive attack of natuRaL eneMies to tHe tRue aRMywoRM
+    Mythimna unipuncta (HawoRtH, 1809) (LepidopteRa: Noctuidae) in foRage cRops'
+  year: 2025
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  authors: Armando Falcón Brindis
+  type: article
+  is_oa: true
+  oa_url: https://zenodo.org/records/20336413/files/source.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Lepidoptera
+  themes: Taxonomy & systematics
+  added: '2026-12-08'
+- id: 10.5281/zenodo.17742500
+  doi: 10.5281/zenodo.17742500
+  openalex_id: W7107862290
+  review: excluded
+  title: Understanding eBird as a National Data Source in Belize
+  year: 2025
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  authors: Jessica C Boles; Abidas, Ash; Elsy, Perez; Jake L. Snaddon
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://zenodo.org/records/17742501/files/Boles%20et%20al.%20UB-ERI%20Brief%202025_11_27.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Aves
+  themes: Populations & communities; Conservation, management & people
+  added: '2026-12-08'
+- id: 10.7939/83206
+  doi: 10.7939/83206
+  openalex_id: W7106036426
+  review: pending
+  title: Carbon Flux Dynamics in a Tropical Dry Forest in Response to Climate Change
+    using Machine Learning
+  year: 2025
+  venue: 'ERA: Education and Research Archive (University of Alberta)'
+  authors: Abdaki, Mohammed Abdulrazzaq
+  type: dissertation
+  language: en
+  is_oa: true
+  oa_url: https://ualberta.scholaris.ca/bitstreams/423a547b-1b7c-45aa-8d82-72083005b254/download
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Plantae
+  themes: Ecosystem processes; Climate & environmental change; Conservation, management
+    & people
+  added: '2026-12-08'
+- id: W7247394399
+  openalex_id: W7247394399
+  review: pending
+  title: Fauna de Pompilidae (Hymenoptera, Pompiloidea) do oeste do Paraná, Brasil
+  year: 2025
+  venue: UNILA Institutional Repository (Federal University for Latin American Integration)
+  authors: Fernanda Albino Festa
+  type: article
+  language: vi
+  is_oa: true
+  oa_url: https://dspace.unila.edu.br/bitstreams/342c9227-be1e-44e5-a300-5011fa29903b/download
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Hymenoptera; Arachnida
+  themes: Populations & communities
+  added: '2026-12-08'
+- id: 10.1111/ddi.70084
+  doi: 10.1111/ddi.70084
+  openalex_id: W4414519740
+  review: pending
+  title: 'Habitat Protection Alone Is Insufficient: Costa Rican Parrots Thrive in
+    Altered Landscapes but Remain Vulnerable to Poaching'
+  year: 2025
+  venue: Diversity and Distributions
+  authors: Pedro Romero‐Vidal; Jomar M. Barbosa; Guillermo Blanco; Fernando Hiraldo;
+    Martina Carrete; José Luis Tella
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ddi.70084
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Aves
+  themes: Populations & communities; Conservation, management & people
+  added: '2026-12-08'
+- id: 10.5281/zenodo.18049206
+  doi: 10.5281/zenodo.18049206
+  openalex_id: W7160762765
+  review: pending
+  title: 'Polillas brujas (Lepidoptera: Erebidae: Thermesiini) de Nicaragua, con 15
+    nuevos registros'
+  year: 2025
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  authors: Jaime Navarrete
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://zenodo.org/records/18049207/files/393-Polillas-Brujas-Nicaragua.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Lepidoptera
+  themes: Taxonomy & systematics
+  added: '2026-12-08'
+- id: 10.11606/t.47.2025.tde-03092026-161825
+  doi: 10.11606/t.47.2025.tde-03092026-161825
+  openalex_id: W7208751372
+  review: pending
+  title: 'Ecology of animal culture: tool use, terrestriality, and risk perception
+    in capuchin monkeys'
+  year: 2025
+  venue: Digital Library of Theses and Dissertations  (Universidade de São Paulo)
+  authors: Tatiane Valença
+  type: dissertation
+  language: en
+  is_oa: true
+  oa_url: https://teses.usp.br/teses/disponiveis/47/47132/tde-03092026-161825/publico/tese_VersaoOriginal_Valenca_Tatiane.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Mammalia
+  themes: Natural history & behavior; Species interactions; Populations & communities
+  added: '2026-12-08'
+- id: 10.1016/j.eswa.2024.123305
+  doi: 10.1016/j.eswa.2024.123305
+  openalex_id: W4391147756
+  review: excluded
+  title: Detection of abnormal operation in geothermal binary plant feed pumps using
+    time-series analytics
+  year: 2024
+  venue: Expert Systems with Applications
+  authors: Paul Michael Baguhin Abrasaldo; Sadiq J. Zarrouk; Alan Mudie; Jonathan
+    Cen; Christine Siega; Andreas W. Kempa-Liehr
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://www.sciencedirect.com/science/article/pii/S0957417424001702/pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Plantae
+  themes: Geology & volcanology
+  added: '2026-12-08'
+- id: W7233599665
+  openalex_id: W7233599665
+  review: excluded
+  title: 'ARQUEOTURISMO EN COSTA RICA: UN PRODUCTO TURÍSTICO PARA LA DIVERSIFICACIÓN
+    Y LA VALORIZACIÓN DEL PATRIMONIO CULTURAL'
+  year: 2024
+  venue: TEC repository (Technological Institute of Costa Rica)
+  authors: Luis Humberto Gutiérrez Galera
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://revistas.tec.ac.cr/index.php/trama/article/download/7089/6884
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Microorganisms
+  themes: Conservation, management & people
+  added: '2026-12-08'
+- id: W7135235675
+  openalex_id: W7135235675
+  review: excluded
+  title: 'Plant diversity in the diet of Costa Rican primates in contrasting habitats:
+    a meta-analysis'
+  year: 2023
+  venue: Investigative News in Education (Universidad de Costa Rica)
+  authors: Oscar Mauricio Chaves Badilla; Vanessa Morales Cerdas; Jazmin Quiros; Inés
+    Azofeifa-Rojas; José Pablo Riba Hernández; Daniela Solano-Rojas; Catalina Chaves-Cordero;
+    Eduardo Chacón‐Madrigal; Amanda Dawn Melin
+  type: preprint
+  language: en
+  is_oa: true
+  oa_url: https://www.kerwa.ucr.ac.cr/bitstreams/f641cd8d-08bb-4316-9eb9-2714cbf60964/download
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Mammalia; Plantae
+  themes: Natural history & behavior; Populations & communities
+  added: '2026-12-08'
+- id: W7165058442
+  openalex_id: W7165058442
+  review: excluded
+  title: Caracterización del zoobentos asociado a la macroalga Colpomenia sinuosa
+    en el litoral rocoso de Barbasquillo, Manabí, Ecuador
+  year: 2023
+  venue: Acta Oceanografica del Pacifico/Acta Oceanográfica del Pacífico
+  authors: Nicole  Mendoza; Anthony  Palma; Luber Javier Quijije-López
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://actaoceanografica.inocar.mil.ec/index.php/raop/article/download/71/245
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Arthropoda; Mollusca; Annelida; Echinodermata
+  themes: Populations & communities
+  added: '2026-12-08'
+- id: W7225480756
+  openalex_id: W7225480756
+  review: excluded
+  title: Cambios en la riqueza y abundancia relativa de los macro y mesomamíferos
+    terrestres del Bosque Protector Oglán Alto en función de la distancia al centro
+    poblado y sus principales vías de acceso
+  year: 2023
+  venue: Repositorio Digital de la Universidad Central del Ecuador
+  authors: Daniela Cristina Olmedo Karolys
+  type: dissertation
+  language: es
+  is_oa: true
+  oa_url: https://www.dspace.uce.edu.ec/bitstreams/a4dc3966-191c-4e46-978a-961e2b117862/download
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Mammalia
+  themes: Populations & communities
+  added: '2026-12-08'
+- id: 10.12957/geouerj.2022.59967
+  doi: 10.12957/geouerj.2022.59967
+  openalex_id: W4311314370
+  review: pending
+  title: REFLEXIONES SOBRE LAS PERSPECTIVAS DEL TURISMO EN COSTA RICA ANTE LA COVID19
+  year: 2022
+  venue: Geo UERJ
+  authors: Merlyn Gutiérrez Cruz; Juan Carlos Ramírez Brenes
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://www.e-publicacoes.uerj.br/index.php/geouerj/article/viewFile/59967/44141
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  themes: Conservation, management & people
+  added: '2026-12-08'
+- id: 10.22458/rb.v33iespecial.4386
+  doi: 10.22458/rb.v33iespecial.4386
+  openalex_id: W4306734974
+  review: pending
+  title: 'Mario Boza: el visionario que abrió las puertas al turismo basado en la
+    naturaleza en Costa Rica'
+  year: 2022
+  venue: Biocenosis
+  authors: Marco Vinicio García León
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://revistas.uned.ac.cr/index.php/biocenosis/article/download/4386/6033
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Plantae
+  themes: Conservation, management & people
+  added: '2026-12-08'
+- id: W7120526078
+  openalex_id: W7120526078
+  review: pending
+  title: 'Nematódeos de quelônios terrestres e dulcícolas da Região Neotropical, com
+    ênfase no Cágado-de-barbicha - Phrynops geoffroanus (Schweigger, 1812) (Testudines:
+    Chelidae) no semiárido brasileiro'
+  year: 2021
+  venue: LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones
+    Científicas)
+  authors: Paulo Henrique Ferreira de Brito
+  type: dissertation
+  language: pt
+  is_oa: true
+  oa_url: https://repositorio.ufpb.br/jspui/bitstream/123456789/35712/1/PauloHenriqueIzidroDeBrito_Dissert.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Nematoda
+  themes: Species interactions; Populations & communities
+  added: '2026-12-08'
+- id: W3206600569
+  openalex_id: W3206600569
+  review: excluded
+  title: Variación en rasgos reproductivos de roedores silvestres a diferente elevación
+    en los Andes bolivianos
+  year: 2021
+  venue: 'Ecología en Bolivia: revista del Instituto de Ecología'
+  authors: Susana Revollo; Adriana Rico‐Cernohorska; Jorge A. Salazar-Bravo
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://www.scielo.org.bo/pdf/reb/v56n2/v56n2-a02.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  themes: Natural history & behavior
+  added: '2026-12-08'
+- id: 10.25145/j.si.2021.04
+  doi: 10.25145/j.si.2021.04
+  openalex_id: W4250180815
+  review: excluded
+  title: Scientia Insularum. Revista de Ciencias Naturales en islas. Nº4 (2021)
+  year: 2021
+  venue: RIULL (Universidad de La Laguna)
+  authors: José Carlos Hernández
+  type: article
+  language: es
+  is_oa: true
+  oa_url: http://riull.ull.es/xmlui/handle/915/26572
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  added: '2026-12-08'
+- id: W7120375395
+  openalex_id: W7120375395
+  review: excluded
+  title: 'Foundations of the absolute gravity measurements: a contribution for the
+    establishment of references in Latin America.'
+  year: 2021
+  venue: LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones
+    Científicas)
+  authors: Iuri Moraes Bjorkstrom
+  type: dissertation
+  language: pt
+  is_oa: true
+  oa_url: https://teses.usp.br/teses/disponiveis/3/3138/tde-28072021-094331/publico/IuriMoraesBjorkstromCorr21.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  themes: Populations & communities
+  added: '2026-12-08'
+- id: 10.7440/res71.2020.04
+  doi: 10.7440/res71.2020.04
+  openalex_id: W3000412708
+  review: excluded
+  title: 'La conservación de la naturaleza en las relaciones Norte-Sur: el pago por
+    los servicios ecosistémicos'
+  year: 2020
+  venue: Revista de Estudios Sociales
+  authors: Cristian Lorenzo; María del Pilar Bueno Rubial
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://revistas.uniandes.edu.co/index.php/res/article/download/6123/6193
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  themes: Conservation, management & people
+  added: '2026-12-08'
+- id: 10.11646/zootaxa.4779.1.2
+  doi: 10.11646/zootaxa.4779.1.2
+  openalex_id: W3037668941
+  review: pending
+  title: 'First record of Nesomesochorinae (Hymenoptera: Ichneumonidae) from America
+    north of Mexico with descriptions of two new species of Nonnus Cresson'
+  year: 2020
+  venue: Zootaxa
+  authors: David B. Wahl; Andrew M. R. Bennett
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://www.mapress.com/zt/article/download/zootaxa.4779.1.2/39779
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Hymenoptera
+  themes: Taxonomy & systematics
+  added: '2026-12-08'
+- id: W2993621308
+  openalex_id: W2993621308
+  review: excluded
+  title: 'Parques arqueológicos en el sur de América Central: el aporte de Carlos
+    Aguilar Piedra'
+  year: 2020
+  venue: Cuadernos de Antropología
+  authors: Francisco Corrales Ulloa
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://archivo.revistas.ucr.ac.cr/index.php/antropologia/article/download/37217/40187
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Microorganisms
+  themes: Conservation, management & people
+  added: '2026-12-08'
+- id: 10.11606/t.59.2020.tde-21082020-093940
+  doi: 10.11606/t.59.2020.tde-21082020-093940
+  openalex_id: W3101310993
+  review: excluded
+  title: Ecological interactions and diversity of insects on Fabaceae species in the
+    Brazilian Cerrado
+  year: 2020
+  venue: Digital Library of Theses and Dissertations  (Universidade de São Paulo)
+  authors: Bruno de Sousa Lopes
+  type: dissertation
+  language: en
+  is_oa: true
+  oa_url: https://teses.usp.br/teses/disponiveis/59/59131/tde-21082020-093940/publico/Tese_BrunoLopes_corrigida_20_ago_20.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Insecta; Plantae
+  themes: Species interactions; Populations & communities; Ecosystem processes
+  added: '2026-12-08'
+- id: W2965495701
+  openalex_id: W2965495701
+  review: excluded
+  title: 'Formación bagaces:: Caracterización de sus unidades para la identificación
+    de depósitos y litofacies'
+  year: 2019
+  venue: Americanae (AECID Library)
+  authors: Juan Pablo Solano Monge; Percy Denyer; Wendy Pérez Fernández; Oscar H.
+    Lücke; María Del Pilar Madrigal Quesada
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://revistas.ucr.ac.cr/index.php/geologica/article/view/36461
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; sector Santa Rosa,
+    Cuajiniquil; found by openalex_fulltext'
+  sectors: Santa Rosa; Marino
+  themes: Geology & volcanology
+  added: '2026-12-08'
+- id: 10.59350/6wddc-skw12
+  doi: 10.59350/6wddc-skw12
+  openalex_id: W7213310393
+  review: excluded
+  title: 'The truth about a true frog: Unknown Costa Rican frog hidden amongst a widespread
+    species'
+  year: 2019
+  authors: Pensoft Editorial Team
+  type: other
+  language: en
+  is_oa: true
+  oa_url: https://rogue-scholar.org/api/records/2pexd-d9v49/files/10.59350_6wddc-skw12.pdf/content
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: not a research paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Amphibia
+  themes: Populations & communities
+  added: '2026-12-08'
+- id: 10.3897/zoologia.36.e32053
+  doi: 10.3897/zoologia.36.e32053
+  openalex_id: W2948750371
+  review: pending
+  title: 'Immature stages of the Selaginella-feeding Euptychia mollina (Nymphalidae:
+    Satyrinae) from the Brazilian Amazon'
+  year: 2019
+  venue: Zoologia (Curitiba)
+  authors: André Victor Lucci Freitas; Luísa L. Mota; Eduardo P. Barbosa; Junia Yasmin
+    Oliveira Carreira
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://zoologia.pensoft.net/article/32053/download/pdf/
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Lepidoptera
+  themes: Natural history & behavior; Species interactions
+  added: '2026-12-08'
+- id: 10.5281/zenodo.16898762
+  doi: 10.5281/zenodo.16898762
+  openalex_id: W7235499045
+  review: excluded
+  title: Towards creating a DNA barcode reference library of geometrid moths from
+    western Himalaya, India
+  year: 2019
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  authors: Pritha Dey; Axel Hausmann; V. P. Uniyal
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://zenodo.org/records/16898763/files/source.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Lepidoptera
+  themes: Taxonomy & systematics
+  added: '2026-12-08'
+- id: W2967076495
+  openalex_id: W2967076495
+  review: pending
+  title: 'El turismo transfronterizo y desarrollo local: potencialidades en la frontera
+    Costa Rica-Nicaragua'
+  year: 2019
+  venue: Geo UERJ
+  authors: José Andrés Barrantes Ortega; Juan Carlos Ramírez Brenes
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://e-publicacoes.uerj.br/geouerj/article/download/38446/29748
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  themes: Populations & communities; Conservation, management & people
+  added: '2026-12-08'
+- id: W7225527890
+  openalex_id: W7225527890
+  review: excluded
+  title: Estudio de la biodiversidad microbiana en las aguas de la laguna del Quilotoa,
+    provincia Cotopaxi-Ecuador
+  year: 2019
+  venue: Repositorio Digital de la Universidad Central del Ecuador
+  authors: Jéssica Joseth Escobar Freire
+  type: dissertation
+  language: es
+  is_oa: true
+  oa_url: https://www.dspace.uce.edu.ec/bitstreams/ace5fb6e-8d31-4c92-983b-032b5a1be551/download
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Microorganisms
+  themes: Populations & communities; Geology & volcanology
+  added: '2026-12-08'
+- id: W3088886249
+  openalex_id: W3088886249
+  review: excluded
+  title: Morphological and biochemical changes during somatic embryogenesis in mahogany,
+    Swietenia macrophylla (Meliaceae)
+  year: 2019
+  venue: Revista de Biología Tropical
+  authors: Andrés Gatica-Arias; Kaliana Vargas-Corrales; Miguel Benavides-Acevedo;
+    Alejandro Bolívar-González; Ethel Sánchez; Elmer García-Díaz; F. Rodríguez; Nien
+    Tzu Weng Huang; M. Hegele; Jens Norbert Wünsche; Marta Valdez-Melara
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://revistas.ucr.ac.cr/index.php/rbt/article/view/34172
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Plantae
+  themes: Populations & communities
+  added: '2026-12-08'
+- id: W2886023687
+  openalex_id: W2886023687
+  review: excluded
+  title: Competencia en el desarrollo de Calycophyllum candidissimum (Vahl) DC. y
+    Guazuma ulmifolia Lam. en bosques secundarios caducifolios del Parque Nacional
+    Palo Verde, Guanacaste, Costa Rica.
+  year: 2018
+  venue: Americanae (AECID Library)
+  authors: Ezequiel Fallas-Montero; Braulio Vílchez‐Alvarado
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://revistas.tec.ac.cr/index.php/kuru/article/download/3598/3322
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Plantae
+  themes: Succession & restoration
+  added: '2026-12-08'
+- id: 10.3897/jhr.64.25219
+  doi: 10.3897/jhr.64.25219
+  openalex_id: W2809893192
+  review: excluded
+  title: Three new species of Dolichogenidea Viereck (Hymenoptera, Braconidae, Microgastrinae)
+    from Australia with exceptionally long ovipositors
+  year: 2018
+  venue: Journal of Hymenoptera Research
+  authors: Erinn P. Fagan‐Jeffries; Steven J. Cooper; Andrew D. Austin
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://jhr.pensoft.net/lib/ajax_srv/article_elements_srv.php?action=download_pdf&item_id=25219
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Hymenoptera
+  themes: Taxonomy & systematics; Species interactions; Populations & communities
+  added: '2026-12-08'
+- id: W2885568475
+  openalex_id: W2885568475
+  review: excluded
+  title: La Reserva Biológica Alberto Manuel Brenes (ReBAMB), un caso pionero de gobernanza
+    compartida en Costa Rica
+  year: 2018
+  venue: Pensamiento Actual
+  authors: Liz Brenes Cambronero; Rónald Sánchez Porras
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://archivo.revistas.ucr.ac.cr/index.php/pensamiento-actual/article/download/33816/33304
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  themes: Conservation, management & people
+  added: '2026-12-08'
+- id: W7120320125
+  openalex_id: W7120320125
+  review: excluded
+  title: Factors affecting the intestinal parasites in capuchin monkeys (Sapajus libidinosus)
+    of the Cerrado/Caatinga ecotone
+  year: 2018
+  venue: LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones
+    Científicas)
+  authors: Gisele Zago
+  type: dissertation
+  language: pt
+  is_oa: true
+  oa_url: https://teses.usp.br/teses/disponiveis/47/47132/tde-01042019-101708/publico/zago_do.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Mammalia
+  themes: Natural history & behavior; Species interactions; Climate & environmental
+    change
+  added: '2026-12-08'
+- id: 10.32473/edis-in1178-2017
+  doi: 10.32473/edis-in1178-2017
+  openalex_id: W3115068621
+  review: excluded
+  title: 'A Shoemaker Butterfly Prepona laertes (Lepidoptera: Nymphalidae)'
+  year: 2017
+  venue: EDIS
+  authors: James E. Hayden
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://journals.flvc.org/edis/article/download/124800/127343
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Lepidoptera
+  themes: Populations & communities
+  added: '2026-12-08'
+- id: W2776632419
+  openalex_id: W2776632419
+  review: excluded
+  title: 'Phylogeny of Sicariidae spiders (Araneae: Haplogynae), with a monograph
+    on Neotropical Sicarius'
+  year: 2017
+  venue: Zoological Journal of the Linnean Society
+  authors: Ivan L. F. Magalhães; Antonio Domingos Brescovit; Adalberto José dos Santos
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://ri.conicet.gov.ar/server/api/core/bitstreams/7d0d86d7-c83f-4a83-80b7-f7d12444ef04/content
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Arachnida
+  themes: Evolution & genetics
+  added: '2026-12-08'
+- id: W2599123027
+  openalex_id: W2599123027
+  review: excluded
+  title: The nest architecture of stingless bees with special reference to those of
+    Costa Rica (Hymenoptera, Apidae)
+  year: 2016
+  venue: Revista de Biología Tropical
+  authors: Alvaro Wille; Charles Duncan Michener
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://revistas.ucr.ac.cr/index.php/rbt/article/view/26200
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Hymenoptera
+  themes: Natural history & behavior; Species interactions
+  added: '2026-12-08'
+- id: W7196979152
+  openalex_id: W7196979152
+  review: excluded
+  title: Prólogo
+  year: 2015
+  venue: Repositorio Universidad Distrital
+  authors: Arturo G. Sánchez-Azofeifa
+  type: editorial
+  language: es
+  is_oa: true
+  oa_url: https://revistas.udistrital.edu.co/index.php/colfor/article/download/8265/9874
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  added: '2026-12-08'
+- id: 10.4081/memoriesei.2015.85
+  doi: 10.4081/memoriesei.2015.85
+  openalex_id: W2225939676
+  review: excluded
+  title: La sovrastima dei metodi molecolari e dei modelli matematici rispetto a quelli
+    tradizionali può condurre a problemi reali nella conoscenza della biodiversità
+    mondiale
+  year: 2015
+  venue: Memorie della Società Entomologica Italiana
+  authors: Ivan Löbl
+  type: article
+  language: it
+  is_oa: true
+  oa_url: http://sei.pagepress.org/index.php/memorie/article/viewFile/315/168
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Plantae
+  themes: Taxonomy & systematics
+  added: '2026-12-08'
+- id: 10.1007/978-3-319-20457-4
+  doi: 10.1007/978-3-319-20457-4
+  openalex_id: W2495384732
+  review: excluded
+  title: The Lives of Lepidopterists
+  year: 2015
+  venue: Springer eBooks
+  authors: Lee A. Dyer; Matthew L. Forister
+  type: book
+  language: en
+  is_oa: false
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Lepidoptera
+  themes: Conservation, management & people
+  added: '2026-12-08'
+- id: W1590254967
+  openalex_id: W1590254967
+  review: excluded
+  title: 'Estrategias para abordar la Educación Ambiental: Un acercamiento a DURANTA;
+    una flor con nombre de árbol.'
+  year: 2015
+  venue: Investigative News in Education (Universidad de Costa Rica)
+  authors: Ana Lorena Chavarría
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://archivo.revistas.ucr.ac.cr/index.php/estudios/article/download/19867/19960
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Plantae
+  themes: Conservation, management & people
+  added: '2026-12-08'
+- id: 10.4081/memoriesei.2015.i
+  doi: 10.4081/memoriesei.2015.i
+  openalex_id: W4253849834
+  review: excluded
+  title: Memorie della Società Entomologica Italiana - Vol 92, No 1-2
+  year: 2015
+  venue: Memorie della Società Entomologica Italiana
+  authors: Società Entomologica Italiana
+  type: article
+  language: it
+  is_oa: true
+  oa_url: http://sei.pagepress.org/index.php/memorie/article/viewFile/316/170
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Plantae
+  added: '2026-12-08'
+- id: 10.1111/zoj.12150
+  doi: 10.1111/zoj.12150
+  openalex_id: W2172127978
+  review: excluded
+  title: 'Cytotaxonomy of the Prosimulium(Diptera: Simuliidae) of Western Asia'
+  year: 2014
+  venue: Zoological Journal of the Linnean Society
+  authors: Peter H. Adler; Ümit Şirin
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://avesis.ogu.edu.tr/publication/details/cb635203-6736-4642-b84b-76a1080bc6ac/oai/document.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Diptera
+  themes: Taxonomy & systematics; Populations & communities
+  added: '2026-12-08'
+- id: W1863967919
+  openalex_id: W1863967919
+  review: excluded
+  title: 'Ant–Aphid Relations in Costa Rica, Central America (Hymenoptera: Formicidae;
+    Hemiptera: Aphididae)'
+  year: 2014
+  venue: Sociobiology
+  authors: William Villalobos Muller
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://ddd.uab.cat/pub/artpub/2012/184354/soc_a2012v59n3p959-970.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Hymenoptera; Hemiptera
+  themes: Taxonomy & systematics
+  added: '2026-12-08'
+- id: W1634923422
+  openalex_id: W1634923422
+  review: excluded
+  title: 'El Centro Internacional de Arreglo de Diferencias Relativas a Inversiones
+    (Ciadi), los arbitrajes y la inversión en Costa Rica: caso Unglaube'
+  year: 2014
+  venue: Investigative News in Education (Universidad de Costa Rica)
+  authors: Duayner Salas Chaverri
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://revistas.ucr.ac.cr/index.php/estudios/article/download/17833/17385
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  themes: Conservation, management & people
+  added: '2026-12-08'
+- id: W2112173565
+  openalex_id: W2112173565
+  review: excluded
+  title: Potential pollinators of Tamarindus indica L. (Caesalpinioideae) in Sudanian
+    region of Burkina Faso
+  year: 2014
+  venue: HAL
+  authors: Boukary Ousmane Diallo; Moussa Ouédraogo; Marie‐Hélène Chevallier; Hélène
+    Isabelle Joly; Martine Hossaert‐McKey; Doyle McKey
+  type: preprint
+  language: fr
+  is_oa: true
+  oa_url: https://hal.science/hal-04300922
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Hymenoptera; Diptera; Plantae
+  themes: Species interactions; Conservation, management & people
+  added: '2026-12-08'
+- id: W2277534816
+  openalex_id: W2277534816
+  review: excluded
+  title: Revisão e análise cladística do gênero Ascra say, 1832, com considerações
+    sobre a filogenia de Edessinae (Heteroptera, Pentatomidae)
+  year: 2014
+  venue: LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones
+    Científicas)
+  authors: Bianca Tamires Silva Dos Santos
+  type: dissertation
+  language: pt
+  is_oa: true
+  oa_url: http://repositorio.ufpa.br/jspui/handle/2011/6896
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Hemiptera
+  themes: Taxonomy & systematics
+  added: '2026-12-08'
+- id: 10.22458/rc.v16i2.2513
+  doi: 10.22458/rc.v16i2.2513
+  openalex_id: W3008003393
+  review: pending
+  title: Sostenibilidad - Recursos Naturales y su relación con la Sociedad Posmoderna
+    en Guanacaste, Costa Rica
+  year: 2013
+  venue: Repertorio Científico
+  authors: Ricardo Morataya Montenegro; Juan Carlos Villegas Arguedas; Steven Oreamuno
+    Herra
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://revistas.uned.ac.cr/index.php/repertorio/article/download/2513/3190
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Plantae
+  themes: Species interactions
+  added: '2026-12-08'
+- id: W3204304756
+  openalex_id: W3204304756
+  review: pending
+  title: 'Establishing Socioeconomic Baselines of Sustainable Fishing Communities:
+    A Study of the Fishermen of Palito and Montero'
+  year: 2012
+  venue: Digital WPI
+  authors: Amy Monique Babeu; Kristin Elizabeth Poti; Johanna Leigh Hartmann; Katelyn
+    A. Cabral
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://digitalcommons.wpi.edu/cgi/viewcontent.cgi?article=4061&context=iqp-all
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  themes: Populations & communities; Conservation, management & people
+  added: '2026-12-08'
+- id: 10.1896/044.018.0209
+  doi: 10.1896/044.018.0209
+  openalex_id: W2016319456
+  review: pending
+  title: Population density of the red howler monkey (Alouatta seniculus) in a tropical
+    dry forest fragment in northwestern Colombia
+  year: 2011
+  venue: Neotropical Primates
+  authors: Juan Carlos Mejía Flórez; Jorge Andrés López Delgado
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://primate.socgen.ucla.edu/index.php/multivitaminic/article/download/738/689
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Mammalia
+  themes: Populations & communities; Climate & environmental change
+  added: '2026-12-08'
+- id: 10.1093/czoolo/56.3.300
+  doi: 10.1093/czoolo/56.3.300
+  openalex_id: W2182165070
+  review: pending
+  title: Can color vision variation explain sex differences in invertebrate foraging
+    by capuchin monkeys?
+  year: 2010
+  venue: Current Zoology
+  authors: Amanda Dawn Melin; Linda Marie Fedigan; Hilary C. Young; Shoji Kawamura
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://academic.oup.com/cz/article-pdf/56/3/300/29810547/czoolo0300.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Mammalia
+  themes: Natural history & behavior
+  added: '2026-12-08'
+- id: W2132341986
+  openalex_id: W2132341986
+  review: excluded
+  title: 'Patterns of nectar production and composition, and morphology of floral
+    nectaries in Helicteres guazumifolia and Helicteres baruensis (Sterculiaceae):'
+  year: 2009
+  venue: LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones
+    Científicas)
+  authors: Loretta Goldberg Jiménez
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://revistas.ucr.ac.cr/index.php/rbt/article/view/21294
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Plantae
+  themes: Natural history & behavior
+  added: '2026-12-08'
+- id: W1865768055
+  openalex_id: W1865768055
+  review: excluded
+  title: 'Substrate vibrations in the scorpion Centruroides margaritatus (Scorpiones:
+    Buthidae) during courtship'
+  year: 2009
+  venue: Investigative News in Education (Universidad de Costa Rica)
+  authors: R. Daniel Briceño; Fabián Bonilla
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://revistas.ucr.ac.cr/index.php/rbt/article/download/21350/21562
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Arachnida
+  themes: Natural history & behavior
+  added: '2026-12-08'
+- id: W2105723161
+  openalex_id: W2105723161
+  review: excluded
+  title: Plants and butterflies of a small urban preserve in the Central Valley of
+    Costa Rica
+  year: 2009
+  venue: LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones
+    Científicas)
+  authors: Kenji Nishida; Ichiro Nakamura; Carlos O. Morales
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://archivo.revistas.ucr.ac.cr/index.php/rbt/article/download/21274/21492
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Lepidoptera; Plantae
+  themes: Taxonomy & systematics
+  added: '2026-12-08'
+- id: W1484181851
+  openalex_id: W1484181851
+  review: excluded
+  title: Organización y características del turismo rural comunitario en Costa Rica
+  year: 2008
+  venue: Anales de Geografía de la Universidad Complutense
+  authors: Marta Nel·lo Andreu
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://repositori.urv.cat/repositori/getDocument/imarina%3A6364314?ds=DocumentPrincipal&mime=application/pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  themes: Populations & communities; Conservation, management & people
+  added: '2026-12-08'
+- id: W1514601008
+  openalex_id: W1514601008
+  review: excluded
+  title: 'Aquatic insect diversity of Costa Rica: state of knowledge'
+  year: 2008
+  venue: Revista de Biología Tropical
+  authors: Mónika Springer
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://archivo.revistas.ucr.ac.cr/index.php/rbt/article/download/27232/27339
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Insecta
+  themes: Taxonomy & systematics; Populations & communities
+  added: '2026-12-08'
+- id: W1505369910
+  openalex_id: W1505369910
+  review: excluded
+  title: Lack of xenoestrogen-induced vitellogenin in male olive ridley sea turtles
+    (Lepidochelys olivacea) from the Pacific coast of Costa Rica
+  year: 2008
+  venue: Revista de Biología Tropical
+  authors: Roldán Arturo Valverde; Kyle W. Selcer; Luis Rólier Lara; Jeffrey Alejandro
+    Sibaja-Cordero
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://revistas.ucr.ac.cr/index.php/rbt/article/view/27203
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Reptilia
+  themes: Natural history & behavior
+  added: '2026-12-08'
+- id: 10.1086/510162
+  doi: 10.1086/510162
+  openalex_id: W2100099008
+  review: excluded
+  title: The Evolution of Signal Design in Manakin Plumage Ornaments
+  year: 2006
+  venue: The American Naturalist
+  authors: Stéphanie M. Doucet; Daniel J. Mennill; Geoffrey E. Hill
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://uwindsor.scholaris.ca/bitstreams/67d06994-f90e-4f60-b999-d8ecb257b990/download
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Aves
+  themes: Evolution & genetics
+  added: '2026-12-08'
+- id: W2147873807
+  openalex_id: W2147873807
+  review: excluded
+  title: 'Occurrence and behavioral patterns of the spotted coastal dolphin Stenella
+    attenuata (Cetacea: delphinidae) in the Gulf of Papagayo, Costa Rica'
+  year: 2005
+  venue: PubMed
+  authors: Laura Johanna May-Collado; Álvaro Ramírez
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://revistas.ucr.ac.cr/index.php/rbt/article/view/14559
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Mammalia
+  themes: Natural history & behavior; Species interactions
+  added: '2026-12-08'
+- id: W2112153715
+  openalex_id: W2112153715
+  review: excluded
+  title: Patterns of cetacean sighting distribution in the Pacific exclusive economic
+    zone of Costa Rica based on data collected from 1979-2001.
+  year: 2005
+  venue: LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones
+    Científicas)
+  authors: Laura Johanna May-Collado; Tim Gerrodette; John Calambokidis; Kristin Rasmussen;
+    Irena Sereg
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://archivo.revistas.ucr.ac.cr/index.php/rbt/article/download/14556/13821
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Mammalia
+  themes: Populations & communities; Conservation, management & people
+  added: '2026-12-08'
+- id: W2947287993
+  openalex_id: W2947287993
+  review: excluded
+  title: Lista de los hongos poliporoides de Costa Rica
+  year: 2005
+  venue: Revista mexicana de micología
+  authors: Julieta Carranza; Armando Ruíz Boyer
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://scientiafungorum.org.mx/index.php/micologia/article/download/940/1120
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Fungi
+  themes: Taxonomy & systematics
+  added: '2026-12-08'
+- id: 10.1590/s0101-81752005000300016
+  doi: 10.1590/s0101-81752005000300016
+  openalex_id: W2060804019
+  review: pending
+  title: História natural da mariposa Chlamydastis smodicopa (Meyrick) (Lepidoptera,
+    Elachistidae, Stenomatinae)
+  year: 2005
+  venue: Revista Brasileira de Zoologia
+  authors: Helena Castanheira de Morais; Indra M. Mahajan; Ivone R. Diniz
+  type: article
+  language: pt
+  is_oa: true
+  oa_url: https://www.scielo.br/j/rbzool/a/Mqvf9jfzFcZF4jGP998tdVN/?lang=pt&format=pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Lepidoptera
+  themes: Natural history & behavior; Conservation, management & people
+  added: '2026-12-08'
+- id: W2596122971
+  openalex_id: W2596122971
+  review: excluded
+  title: 'The First Gregarious Species of the Agathidinae (Hymenoptera: Braconidae)'
+  year: 2004
+  venue: Biodiversity Heritage Library (Smithsonian Institution)
+  authors: Carlos Eduardo Sarmiento; Michael J. Sharkey; D. H. Janzen
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://www.biodiversitylibrary.org/part/19219
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Hymenoptera
+  themes: Ecosystem processes
+  added: '2026-12-08'
+- id: W2626003872
+  openalex_id: W2626003872
+  review: excluded
+  title: The Enigmatic Biology of the Ichneumonid Subfamily Lycorininae
+  year: 2004
+  venue: Biodiversity Heritage Library (Smithsonian Institution)
+  authors: James Coronado-Rivera; Allan González-Herrera; I. D. Gauld; Paul Hanson
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://www.biodiversitylibrary.org/part/19212
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Hymenoptera
+  themes: Species interactions
+  added: '2026-12-08'
+- id: W2972137476
+  openalex_id: W2972137476
+  review: pending
+  title: Estudio morfológico, filogenético y fenológico de Smilax L. (Smilacaceae)
+    en Costa Rica, con implicaciones sistemáticas
+  year: 2003
+  venue: Americanae (AECID Library)
+  authors: Lilian Ferrufino Acosta
+  type: dissertation
+  language: es
+  is_oa: true
+  oa_url: http://repositorio.sibdi.ucr.ac.cr:8080/jspui/handle/123456789/2456
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Plantae; Fungi
+  themes: Evolution & genetics
+  added: '2026-12-08'
+- id: W1937914276
+  openalex_id: W1937914276
+  review: excluded
+  title: Estado actual del conocimiento y la conservación de los moluscos continentales
+    de Costa Rica
+  year: 2003
+  venue: Revista de Biología Tropical
+  authors: Zaidett Barrientos
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://revistas.ucr.ac.cr/index.php/rbt/article/view/26387
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Insecta; Mollusca
+  themes: Populations & communities; Ecosystem processes; Conservation, management
+    & people
+  added: '2026-12-08'
+- id: W2608634823
+  openalex_id: W2608634823
+  review: excluded
+  title: Tourismus und nachhaltige Entwicklung ländlicher Regionen in systemischer
+    Perspektive. Beispiele aus Costa Rica
+  year: 2003
+  venue: PERIPHERIE – Politik • Ökonomie • Kultur
+  authors: Wolfgang Hagen Hein
+  type: article
+  language: de
+  is_oa: true
+  oa_url: https://budrich-journals.de/index.php/peripherie/article/download/27233/23781
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  themes: Conservation, management & people
+  added: '2026-12-08'
+- id: W2971832112
+  openalex_id: W2971832112
+  review: pending
+  title: Efecto de la variación estacional en la cantidad de luz y de las interacciones
+    planta-herbívoro sobre la fenología inversa de Jacquinia nervosa (Theophrastaceae)
+  year: 2002
+  venue: Americanae (AECID Library)
+  authors: Chaves Badilla; Óscar Mauricio
+  type: dissertation
+  language: es
+  is_oa: true
+  oa_url: http://repositorio.sibdi.ucr.ac.cr:8080/jspui/handle/123456789/2454
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Plantae
+  themes: Species interactions
+  added: '2026-12-08'
+- id: W7242555696
+  openalex_id: W7242555696
+  review: excluded
+  title: Presencia de mamíferos terrestres medianos y grandes en el Parque Nacional
+    y Área Natural de Manejo Integrado Cotapata a través del uso de métodos indirectos
+  year: 2001
+  venue: SciELO Bolivia - Scientific Electronic Library Online
+  authors: Boris Ríos-Uzeda
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://www.scielo.org.bo/pdf/reb/n35/2075-5023-reb-35-3.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Mammalia
+  themes: Conservation, management & people
+  added: '2026-12-08'
+- id: W2138461956
+  openalex_id: W2138461956
+  review: excluded
+  title: 'Odonata of Costa Rica: Diversity and checklist of species'
+  year: 2000
+  venue: LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones
+    Científicas)
+  authors: Alonso Ramírez; Dennis R. Paulson; Carlos Esquive
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://revistas.ucr.ac.cr/index.php/rbt/article/view/18704
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Odonata
+  themes: Taxonomy & systematics; Populations & communities
+  added: '2026-12-08'
+- id: W2096791040
+  openalex_id: W2096791040
+  review: excluded
+  title: Efecto de las actividades humanas sobre la diversidad de mamíferos terrestres
+    en un gradiente altitudinal
+  year: 1999
+  venue: Americanae (AECID Library)
+  authors: Lilliana Piedra; Leonardo Maffei
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://revistas.ucr.ac.cr/index.php/rbt/article/view/18707
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Mammalia
+  themes: Populations & communities
+  added: '2026-12-08'
+- id: 10.1046/j.1365-3008.1999.00037.x
+  doi: 10.1046/j.1365-3008.1999.00037.x
+  openalex_id: W2164016754
+  review: excluded
+  title: Wildlife rescues—the case of the Petit Saut hydroelectric dam in French Guiana
+  year: 1999
+  venue: Oryx
+  authors: Jean‐Christophe Vié
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F10FD58E995A2B97121EA721411AC29D/S0030605300030374a.pdf/div-class-title-wildlife-rescues-the-case-of-the-petit-saut-hydroelectric-dam-in-french-guiana-div.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Mammalia; Reptilia
+  themes: Conservation, management & people
+  added: '2026-12-08'
+- id: 10.5281/zenodo.18200878
+  doi: 10.5281/zenodo.18200878
+  openalex_id: W7119903238
+  review: excluded
+  title: Biological Invasions by Exotic Grasses, the Grass/Fire Cycle, and Global
+    Change
+  year: 1992
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  authors: Carla M. D’Antonio; Peter M. Vitousek
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://zenodo.org/records/18200879/files/D&quot;Antonio%20e%20Vitousek%20-%20Biological%20Invasions%20by%20Exotic%20Grasses,%20the%20Grass.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Plantae
+  themes: Climate & environmental change; Conservation, management & people
+  added: '2026-12-08'
+- id: W2193421924
+  openalex_id: W2193421924
+  review: excluded
+  title: Blooming history of the costa rican bamboos
+  year: 1991
+  venue: Revista de Biología Tropical
+  authors: Richard Walter Pohl
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://archivo.revistas.ucr.ac.cr/index.php/rbt/article/download/24837/25051
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Plantae
+  themes: Conservation, management & people
+  added: '2026-12-08'
+- id: W158190363
+  openalex_id: W158190363
+  review: excluded
+  title: Troop movement and food habits of white-faced monkeys in a tropical-dry forest.
+  year: 1987
+  venue: LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones
+    Científicas)
+  authors: D. Moscow; Christopher S. Vaughan
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://archivo.revistas.ucr.ac.cr/index.php/rbt/article/download/24007/24163
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  taxa: Mammalia
+  themes: Natural history & behavior
+  added: '2026-12-08'
+- id: W1940105393
+  openalex_id: W1940105393
+  review: excluded
+  title: A produção científica brasileira segundo os dados do I.S.I. - III. C.I. E.
+    N. C. I. A /Brasil um catálogo multiindexado sobre a produção científica brasileira
+    de circulação internacional
+  year: 1981
+  venue: Arca - Repositório Institucional da Fiocruz
+  authors: Jorge Henrique Carlos Aires; Carlos Medicis Morel
+  type: article
+  language: pt
+  is_oa: true
+  oa_url: https://arca.fiocruz.br/handle/icict/14704
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: duplicate of a listed paper; found by openalex_fulltext'
+  sectors: ''
+  themes: Taxonomy & systematics
+  added: '2026-12-08'
 
