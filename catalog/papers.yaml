@@ -94860,7 +94860,7 @@
   added: '2026-11-23'
 - id: W2398008496
   openalex_id: W2398008496
-  review: pending
+  review: excluded
   title: Cultivo de especies maderables nativas de alto valor para pequeños y medianos
     productores
   year: 2015
@@ -96874,7 +96874,7 @@
   added: '2026-11-23'
 - id: W2944391091
   openalex_id: W2944391091
-  review: pending
+  review: approved
   title: RESPONSES BY BUTTERFLIES TO SEASONAL CONDITIONS IN LOWLAND GUANACASTE PROVINCE
     COSTA-RICA
   year: 1981
@@ -97949,7 +97949,7 @@
   added: '2026-12-01'
 - id: W4406877339
   openalex_id: W4406877339
-  review: pending
+  review: excluded
   title: Descriptions of one hundred new species of Hesperiidae.
   year: 2023
   venue: PubMed
@@ -98180,7 +98180,7 @@
 - id: 10.15517/h.v35i1.49908
   doi: 10.15517/h.v35i1.49908
   openalex_id: W4210573825
-  review: pending
+  review: excluded
   title: Las rutas históricas del desarrollo de las ciencias biológicas en Costa Rica
   year: 2022
   venue: Revista Herencia
@@ -98198,7 +98198,7 @@
 - id: 10.2478/helm-2022-0029
   doi: 10.2478/helm-2022-0029
   openalex_id: W4312907281
-  review: pending
+  review: excluded
   title: 'Discovery of a new genus and species of Allocreadiidae (Trematoda) in Mexico:
     Mesoamericatrema magnisacculus n. gen. n. sp'
   year: 2022
@@ -98219,7 +98219,7 @@
 - id: 10.15446/caldasia.v44n3.97215
   doi: 10.15446/caldasia.v44n3.97215
   openalex_id: W4308727539
-  review: pending
+  review: excluded
   title: Malvaceae neotropicae novae vel minus cognitae XI. Una nueva Quararibea de
     Panamá y notas sobre especies afines
   year: 2022
@@ -98239,7 +98239,7 @@
 - id: 10.3897/zookeys.1083.76651
   doi: 10.3897/zookeys.1083.76651
   openalex_id: W4206920157
-  review: pending
+  review: excluded
   title: DNA barcoding of the leaf-miner flies (Diptera, Agromyzidae) of Mitaraka,
     French Guiana
   year: 2022
@@ -98259,7 +98259,7 @@
 - id: 10.3390/insects13111069
   doi: 10.3390/insects13111069
   openalex_id: W4309710806
-  review: pending
+  review: excluded
   title: 'New Distributional Records and Characterization of the Climatic Niche of
     Lepturges (Lepturges) limpidus Bates, 1872 (Coleoptera, Cerambycidae): Sink or
     Source Population?'
@@ -98281,7 +98281,7 @@
 - id: 10.11606/d.11.2022.tde-13052022-163051
   doi: 10.11606/d.11.2022.tde-13052022-163051
   openalex_id: W4280508220
-  review: pending
+  review: excluded
   title: 'Taxonomia integrativa de Cotesia Cameron (Hymenoptera: Braconidae) e seu
     potencial para controle biológico na região Neotropical, com ênfase no Brasil'
   year: 2022
@@ -98320,7 +98320,7 @@
   added: '2026-12-01'
 - id: W7135295732
   openalex_id: W7135295732
-  review: pending
+  review: excluded
   title: 'Recordando el espacio: El caso de una comunidad de ex-refugiadas y ex-refugiados
     del conflicto armado salvadoreño en Guanacaste, Costa Rica.'
   year: 2022
@@ -98360,7 +98360,7 @@
 - id: 10.22458/rna.v13i1.4342
   doi: 10.22458/rna.v13i1.4342
   openalex_id: W4295066356
-  review: pending
+  review: excluded
   title: 'evolución de la actividad turística en Costa Rica: Crecimiento antes de
     la pandemia y resiliencia a partir de la reapertura'
   year: 2022
@@ -98397,7 +98397,7 @@
 - id: 10.30909/vol.04.s1.141161
   doi: 10.30909/vol.04.s1.141161
   openalex_id: W3211060621
-  review: pending
+  review: approved
   title: Volcano hazard and surveillance in Costa Rica
   year: 2021
   venue: Volcanica
@@ -98478,7 +98478,7 @@
 - id: 10.15517/ra.v11i1.46097
   doi: 10.15517/ra.v11i1.46097
   openalex_id: W4285318677
-  review: pending
+  review: excluded
   title: 'Especies de árboles vedadas en la Sede Rodrigo Facio de la Universidad de
     Costa Rica: propuesta paisajística para su conservación'
   year: 2021
@@ -98538,7 +98538,7 @@
 - id: 10.18845/tramarcsh.v10i1.5783
   doi: 10.18845/tramarcsh.v10i1.5783
   openalex_id: W3200543765
-  review: pending
+  review: excluded
   title: La imagen de Cartago, Costa Rica como un destino religioso desde la percepción
     del turista
   year: 2021
@@ -98558,7 +98558,7 @@
 - id: 10.1111/gcb.15928
   doi: 10.1111/gcb.15928
   openalex_id: W3207542471
-  review: pending
+  review: approved
   title: Liana optical traits increase tropical forest albedo and reduce ecosystem
     productivity
   year: 2021
@@ -98582,7 +98582,7 @@
 - id: 10.3390/geosciences10060211
   doi: 10.3390/geosciences10060211
   openalex_id: W3031805077
-  review: pending
+  review: approved
   title: State of the Art of Geodiversity, Geoconservation, and Geotourism in Costa
     Rica
   year: 2020
@@ -98660,7 +98660,7 @@
 - id: 10.2172/1714376
   doi: 10.2172/1714376
   openalex_id: W3107092132
-  review: pending
+  review: approved
   title: 'Extrapolating carbon dynamics of seasonally dry tropical forests across
     geographic scales and into future climates: improving simulation models with empirical
     observations. Final report'
@@ -98702,7 +98702,7 @@
 - id: 10.15517/cat.v30i1.37217
   doi: 10.15517/cat.v30i1.37217
   openalex_id: W2993621308
-  review: pending
+  review: excluded
   title: 'Parques arqueológicos en el sur de América Central: el aporte de Carlos
     Aguilar Piedra'
   year: 2020
@@ -98778,7 +98778,7 @@
 - id: 10.35537/10915/120665
   doi: 10.35537/10915/120665
   openalex_id: W4200126824
-  review: pending
+  review: excluded
   title: 'Distribución geográfica y variación interpoblacional del endoparasitoide
     larval Pseudapanteles dignus (Hymenoptera: Braconidae), agente de control biológico
     de la “polilla del tomate” Tuta absoluta (Lepidoptera: Gelechiidae) en la Argentina'
@@ -98800,7 +98800,7 @@
 - id: 10.1002/ajp.23096
   doi: 10.1002/ajp.23096
   openalex_id: W3002707289
-  review: pending
+  review: excluded
   title: High density of white‐faced capuchins (Cebus capucinus) and habitat quality
     in the Taboga Forest of Costa Rica
   year: 2020
@@ -98822,7 +98822,7 @@
 - id: 10.15517/h.v33i1.43308
   doi: 10.15517/h.v33i1.43308
   openalex_id: W3200372591
-  review: pending
+  review: excluded
   title: RENDIDOS ANTE LA GUARIA MORADA
   year: 2020
   venue: Revista Herencia
@@ -98841,7 +98841,7 @@
 - id: 10.11144/javeriana.10554.12035
   doi: 10.11144/javeriana.10554.12035
   openalex_id: W4287654830
-  review: pending
+  review: excluded
   title: 'Las exuvias púpales como método de muestreo de los quironómidos en la sabana
     de Bogotá : el caso de la quebrada La Vieja en los cerros orientales'
   year: 2020
@@ -98861,7 +98861,7 @@
 - id: 10.5281/zenodo.3515364
   doi: 10.5281/zenodo.3515364
   openalex_id: W3019644754
-  review: pending
+  review: excluded
   title: 'Description of a new species of the genus Psoralis Mabille, 1904 with a
     note on two other Panamanian species of the genus (Lepidoptera: Hesperiidae: Hesperiinae:
     Moncini)'
@@ -99056,7 +99056,7 @@
 - id: 10.15517/aeca.v45i0.40698
   doi: 10.15517/aeca.v45i0.40698
   openalex_id: W3013492623
-  review: pending
+  review: excluded
   title: 'Las élites centroamericanas y la diversificación de inversiones: Los mercados
     de agua en Guatemala y Costa Rica'
   year: 2019
@@ -99075,7 +99075,7 @@
 - id: 10.15359/rca.53-2.4
   doi: 10.15359/rca.53-2.4
   openalex_id: W2954658007
-  review: pending
+  review: approved
   title: Análisis de las series de tiempo de variables biofísicas para cuatro ecorregiones
     de Guanacaste, Costa Rica
   year: 2019
@@ -99232,7 +99232,7 @@
 - id: 10.1111/mec.14941
   doi: 10.1111/mec.14941
   openalex_id: W2901536057
-  review: pending
+  review: approved
   title: Approaches to integrating genetic data into ecological networks
   year: 2018
   venue: Molecular Ecology
@@ -99449,7 +99449,7 @@
 - id: 10.15359/rh.78.3
   doi: 10.15359/rh.78.3
   openalex_id: W2911040244
-  review: pending
+  review: excluded
   title: 'Upala: paisajes reconstruidos por sus antiguos inmigrantes'
   year: 2018
   venue: Revista de Historia
@@ -99486,7 +99486,7 @@
   added: '2026-12-01'
 - id: W2947142227
   openalex_id: W2947142227
-  review: pending
+  review: approved
   title: The function and evolution of vocal and visual signals in a Neotropical songbird,
     the Rufous-capped Warbler (Basileuterus rufifrons)
   year: 2018
@@ -99505,7 +99505,7 @@
   added: '2026-12-01'
 - id: W3187607767
   openalex_id: W3187607767
-  review: pending
+  review: excluded
   title: 'Sistemática y ecología de las hormigas predadoras (Formicidae: Ponerinae)
     de la Argentina'
   year: 2018
@@ -99526,7 +99526,7 @@
 - id: 10.1002/ecs2.2474
   doi: 10.1002/ecs2.2474
   openalex_id: W2896914921
-  review: pending
+  review: excluded
   title: How to estimate population size in crocodylians? Population ecology of American
     crocodiles in Coiba Island as study case
   year: 2018
@@ -99572,7 +99572,7 @@
   added: '2026-12-01'
 - id: W3193735731
   openalex_id: W3193735731
-  review: pending
+  review: excluded
   title: Propuesta de interpretación ambiental y turística para el sendero elevado
     y la torre de avistamiento del Refugio Nacional de Vida Silvestre Mixto Caño Negro
   year: 2018
@@ -99635,7 +99635,7 @@
 - id: 10.15381/rpb.v24i2.13492
   doi: 10.15381/rpb.v24i2.13492
   openalex_id: W2737492075
-  review: pending
+  review: approved
   title: 'Early Stages of Morpho amathonte (Lepidoptera: Nymphalidae, Morphinae) and
     its Variation on the Pacific Coast of Costa Rica'
   year: 2017
@@ -99675,7 +99675,7 @@
 - id: 10.15517/h.v30i1.29920
   doi: 10.15517/h.v30i1.29920
   openalex_id: W2741384900
-  review: pending
+  review: approved
   title: Protección del patrimonio cultural y arquelógico del distrito de Curubandé,
     cantón de Liberia, mediante el plan de desarrollo turístico sostenible
   year: 2017
@@ -99732,7 +99732,7 @@
 - id: 10.1139/facets-2016-0061
   doi: 10.1139/facets-2016-0061
   openalex_id: W2769976663
-  review: pending
+  review: approved
   title: 'Diversity of parasitoid and parasitic wasps across a latitudinal gradient:
     Using public DNA records to work within a taxonomic impediment'
   year: 2017
@@ -99893,7 +99893,7 @@
 - id: 10.15359/udre.7-1.6
   doi: 10.15359/udre.7-1.6
   openalex_id: W2729569337
-  review: pending
+  review: excluded
   title: Evaluación del componente forestal de la Reserva Biológica Lomas Barbudal
   year: 2017
   venue: Universidad en Diálogo Revista de Extensión
@@ -100110,7 +100110,7 @@
 - id: 10.15517/rgac.v54i0.23283
   doi: 10.15517/rgac.v54i0.23283
   openalex_id: W2401703150
-  review: pending
+  review: approved
   title: Modelo mínimo unidimensional de velocidades de la onda P para la cordillera
     volcánica de Guanacaste, Costa Rica
   year: 2016
@@ -100129,7 +100129,7 @@
 - id: 10.15359/rgac.1-56.7
   doi: 10.15359/rgac.1-56.7
   openalex_id: W2403981881
-  review: pending
+  review: excluded
   title: 'Evaluación de la cobertura boscosa en Costa Rica: un análisis a nivel de
     áreas de conservación en el año 2000'
   year: 2016
@@ -100148,7 +100148,7 @@
   added: '2026-12-01'
 - id: W2513708266
   openalex_id: W2513708266
-  review: pending
+  review: excluded
   title: 'La viuda negra en Costa Rica: Información general'
   year: 2016
   venue: Americanae (AECID Library)
@@ -100166,7 +100166,7 @@
   added: '2026-12-01'
 - id: W3201952141
   openalex_id: W3201952141
-  review: pending
+  review: excluded
   title: Formación de lago en el fondo de cráter activo y otros cambios en el Volcán
     Turrialba (Basado en trabajo de campo del 28 de mayo de 2015)
   year: 2016
@@ -100184,7 +100184,7 @@
   added: '2026-12-01'
 - id: W2276850321
   openalex_id: W2276850321
-  review: pending
+  review: excluded
   title: Habitat use of small terrestrial rodents in the Costa Rican highlands
   year: 2016
   venue: LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones
@@ -100261,7 +100261,7 @@
 - id: 10.1017/s0960428615000050
   doi: 10.1017/s0960428615000050
   openalex_id: W2198890903
-  review: pending
+  review: excluded
   title: 'A MONOGRAPHIC REVISION OF THE GENUS PODOCARPUS (PODOCARPACEAE): III. THE
     SPECIES OF THE CENTRAL AMERICA AND NORTHERN MEXICO BIOREGIONS'
   year: 2015
@@ -100281,7 +100281,7 @@
   added: '2026-12-01'
 - id: W3201928961
   openalex_id: W3201928961
-  review: pending
+  review: excluded
   title: Geomorfología reciente del fondo de cráter activo y otros cambios en el Volcán
     Turrialba
   year: 2015
@@ -100317,7 +100317,7 @@
 - id: 10.15517/rehmlac.v6i2.18198
   doi: 10.15517/rehmlac.v6i2.18198
   openalex_id: W1532894426
-  review: pending
+  review: excluded
   title: 'Los primeros escudos de Costa Rica: ¿fundamentos masónicos?'
   year: 2015
   venue: Revista de Estudios Históricos de la Masonería Latinoamericana y Caribeña
@@ -100335,7 +100335,7 @@
 - id: 10.1016/j.lithos.2015.04.015
   doi: 10.1016/j.lithos.2015.04.015
   openalex_id: W2064410017
-  review: pending
+  review: approved
   title: A melt-focusing zone in the lithospheric mantle preserved in the Santa Elena
     Ophiolite, Costa Rica
   year: 2015
@@ -100355,7 +100355,7 @@
 - id: 10.15517/cat.v25i1.19767
   doi: 10.15517/cat.v25i1.19767
   openalex_id: W2158239833
-  review: pending
+  review: approved
   title: 'Revisión de la secuencia cultural Orosí-Tempisque de la Gran Nicoya: Nuevos
     datos provenientes de las excavaciones del sitio Manzanillo (G-430 Mz)'
   year: 2015
@@ -100553,7 +100553,7 @@
 - id: 10.14288/1.0165851
   doi: 10.14288/1.0165851
   openalex_id: W2301296609
-  review: pending
+  review: approved
   title: The influence of spatial processes at multiple scales on local community
     structure and function
   year: 2014
@@ -100667,7 +100667,7 @@
   added: '2026-12-01'
 - id: W2903519001
   openalex_id: W2903519001
-  review: pending
+  review: excluded
   title: Impacto del turismo en el comportamiento del mono carablanca (Cebus capucinus,
     Linnaeus, 1758) en el Parque Nacional Manuel Antonio, Costa Rica
   year: 2013
@@ -100802,7 +100802,7 @@
 - id: 10.1371/journal.pone.0036514
   doi: 10.1371/journal.pone.0036514
   openalex_id: W2023917218
-  review: pending
+  review: approved
   title: 'Wolbachia and DNA Barcoding Insects: Patterns, Potential, and Problems'
   year: 2012
   venue: PLoS ONE
@@ -100865,7 +100865,7 @@
 - id: 10.15359/rca.43-1.6
   doi: 10.15359/rca.43-1.6
   openalex_id: W2335354293
-  review: pending
+  review: approved
   title: Manejo de cocodrilos (Crocodylus acutus) en estanques de cultivo de tilapia
     en Cañas, Guanacaste
   year: 2012
@@ -100959,7 +100959,7 @@
   added: '2026-12-01'
 - id: W3122524064
   openalex_id: W3122524064
-  review: pending
+  review: excluded
   title: Unravelling a hotchpotch
   year: 2012
   venue: Leiden Repository (Leiden University)
@@ -100978,7 +100978,7 @@
 - id: 10.5287/ora-qan2a1nmb
   doi: 10.5287/ora-qan2a1nmb
   openalex_id: W1684434057
-  review: pending
+  review: excluded
   title: InSAR measurements of volcano deformation on the Central American Volcanic
     Arc
   year: 2012
@@ -101036,7 +101036,7 @@
   added: '2026-12-01'
 - id: W752382877
   openalex_id: W752382877
-  review: pending
+  review: excluded
   title: La participación social como método de conservación. Estudio de caso en el
     área de conservación arenal Huetar norte de Costa Rica
   year: 2011
@@ -101073,7 +101073,7 @@
 - id: 10.1002/ajp.20971
   doi: 10.1002/ajp.20971
   openalex_id: W1576388462
-  review: pending
+  review: excluded
   title: 'Anointing variation across wild capuchin populations: a review of material
     preferences, bout frequency and anointing sociality in Cebus and Sapajus'
   year: 2011
@@ -102234,7 +102234,7 @@
   added: '2026-12-01'
 - id: W7135305742
   openalex_id: W7135305742
-  review: pending
+  review: approved
   title: Variación estacional del viento en Costa Rica y su relación con los regímenes
     de lluvia
   year: 2002
@@ -102273,7 +102273,7 @@
   added: '2026-12-01'
 - id: W1618994203
   openalex_id: W1618994203
-  review: pending
+  review: approved
   title: Evolution of the organization for tropical studies.
   year: 2002
   venue: PubMed
@@ -103085,7 +103085,7 @@
 - id: 10.1007/s10750-026-06473-9
   doi: 10.1007/s10750-026-06473-9
   openalex_id: W7242137394
-  review: pending
+  review: excluded
   title: Regional contrasts in the response of cryptobenthic reef fishes to habitat
     complexity in the Eastern Tropical Pacific
   year: 2026
@@ -103105,7 +103105,7 @@
 - id: 10.1111/gcb.71219
   doi: 10.1111/gcb.71219
   openalex_id: W7244556166
-  review: pending
+  review: approved
   title: Leaf Photosynthetic, Structural, and Nutrient Trait Variation in Tropical
     Forest Trees Exposed to Long‐Term Naturally Elevated CO 2
   year: 2026
@@ -103186,7 +103186,7 @@
   added: '2026-12-08'
 - id: W7245602265
   openalex_id: W7245602265
-  review: pending
+  review: excluded
   title: 'Discovery of the oldest fossils of Panama: Early Cretaceous radiolarians
     from Miocene conglomerate in the Canal Zone'
   year: 2017
@@ -103297,7 +103297,7 @@
   added: '2026-12-08'
 - id: W7242659241
   openalex_id: W7242659241
-  review: pending
+  review: approved
   title: Soil mapping on the Pleistocene ignimbritic Bagaces Formation, Guanacaste,
     Costa Rica
   year: 1995
@@ -103336,7 +103336,7 @@
 - id: 10.1002/hyp.70448
   doi: 10.1002/hyp.70448
   openalex_id: W7134162913
-  review: pending
+  review: approved
   title: Global Comparison of Aqueous Geochemistry and Dissolved H 2 / CH 4 in Continental
     Low Temperature Serpentinization–Influenced Environments
   year: 2026
@@ -103542,7 +103542,7 @@
 - id: 10.1002/ece3.73337
   doi: 10.1002/ece3.73337
   openalex_id: W7143301273
-  review: pending
+  review: excluded
   title: Moth Communities Are More Diverse in the Understory Than in the Canopy of
     a Tropical Lowland Rainforest in NW Ecuador
   year: 2026
@@ -103644,7 +103644,7 @@
 - id: 10.1029/2025gc012442
   doi: 10.1029/2025gc012442
   openalex_id: W7160929593
-  review: pending
+  review: excluded
   title: 'Tectonics and Sliver Motion in Costa Rica: Strain Partitioning Constrained
     by GNSS Velocities Data'
   year: 2026
@@ -103683,7 +103683,7 @@
 - id: 10.1002/ppp3.70203
   doi: 10.1002/ppp3.70203
   openalex_id: W7144267268
-  review: pending
+  review: excluded
   title: 'Exploring Costa Rica''s fungal trends: Insights from digitized specimens'
   year: 2026
   venue: Plants People Planet
@@ -103744,7 +103744,7 @@
 - id: 10.5281/zenodo.17845384
   doi: 10.5281/zenodo.17845384
   openalex_id: W7110041277
-  review: pending
+  review: excluded
   title: 'SPECIES IDENTIFICATION AND BIODIVERSITY ASSESSMENT THROUGH DNA BARCODING:
     A CASE STUDY OF BUTTERFLY'
   year: 2025
@@ -103866,7 +103866,7 @@
 - id: 10.7939/83206
   doi: 10.7939/83206
   openalex_id: W7106036426
-  review: pending
+  review: approved
   title: Carbon Flux Dynamics in a Tropical Dry Forest in Response to Climate Change
     using Machine Learning
   year: 2025
@@ -103886,7 +103886,7 @@
   added: '2026-12-08'
 - id: W7247394399
   openalex_id: W7247394399
-  review: pending
+  review: excluded
   title: Fauna de Pompilidae (Hymenoptera, Pompiloidea) do oeste do Paraná, Brasil
   year: 2025
   venue: UNILA Institutional Repository (Federal University for Latin American Integration)
@@ -103905,7 +103905,7 @@
 - id: 10.1111/ddi.70084
   doi: 10.1111/ddi.70084
   openalex_id: W4414519740
-  review: pending
+  review: approved
   title: 'Habitat Protection Alone Is Insufficient: Costa Rican Parrots Thrive in
     Altered Landscapes but Remain Vulnerable to Poaching'
   year: 2025
@@ -103926,7 +103926,7 @@
 - id: 10.5281/zenodo.18049206
   doi: 10.5281/zenodo.18049206
   openalex_id: W7160762765
-  review: pending
+  review: excluded
   title: 'Polillas brujas (Lepidoptera: Erebidae: Thermesiini) de Nicaragua, con 15
     nuevos registros'
   year: 2025
@@ -103946,7 +103946,7 @@
 - id: 10.11606/t.47.2025.tde-03092026-161825
   doi: 10.11606/t.47.2025.tde-03092026-161825
   openalex_id: W7208751372
-  review: pending
+  review: approved
   title: 'Ecology of animal culture: tool use, terrestriality, and risk perception
     in capuchin monkeys'
   year: 2025
@@ -104066,7 +104066,7 @@
 - id: 10.12957/geouerj.2022.59967
   doi: 10.12957/geouerj.2022.59967
   openalex_id: W4311314370
-  review: pending
+  review: excluded
   title: REFLEXIONES SOBRE LAS PERSPECTIVAS DEL TURISMO EN COSTA RICA ANTE LA COVID19
   year: 2022
   venue: Geo UERJ
@@ -104103,7 +104103,7 @@
   added: '2026-12-08'
 - id: W7120526078
   openalex_id: W7120526078
-  review: pending
+  review: excluded
   title: 'Nematódeos de quelônios terrestres e dulcícolas da Região Neotropical, com
     ênfase no Cágado-de-barbicha - Phrynops geoffroanus (Schweigger, 1812) (Testudines:
     Chelidae) no semiárido brasileiro'
@@ -104198,7 +104198,7 @@
 - id: 10.11646/zootaxa.4779.1.2
   doi: 10.11646/zootaxa.4779.1.2
   openalex_id: W3037668941
-  review: pending
+  review: excluded
   title: 'First record of Nesomesochorinae (Hymenoptera: Ichneumonidae) from America
     north of Mexico with descriptions of two new species of Nonnus Cresson'
   year: 2020
@@ -104296,7 +104296,7 @@
 - id: 10.3897/zoologia.36.e32053
   doi: 10.3897/zoologia.36.e32053
   openalex_id: W2948750371
-  review: pending
+  review: excluded
   title: 'Immature stages of the Selaginella-feeding Euptychia mollina (Nymphalidae:
     Satyrinae) from the Brazilian Amazon'
   year: 2019
@@ -104336,7 +104336,7 @@
   added: '2026-12-08'
 - id: W2967076495
   openalex_id: W2967076495
-  review: pending
+  review: approved
   title: 'El turismo transfronterizo y desarrollo local: potencialidades en la frontera
     Costa Rica-Nicaragua'
   year: 2019
@@ -104739,7 +104739,7 @@
   added: '2026-12-08'
 - id: W3204304756
   openalex_id: W3204304756
-  review: pending
+  review: excluded
   title: 'Establishing Socioeconomic Baselines of Sustainable Fishing Communities:
     A Study of the Fishermen of Palito and Montero'
   year: 2012
@@ -104779,7 +104779,7 @@
 - id: 10.1093/czoolo/56.3.300
   doi: 10.1093/czoolo/56.3.300
   openalex_id: W2182165070
-  review: pending
+  review: approved
   title: Can color vision variation explain sex differences in invertebrate foraging
     by capuchin monkeys?
   year: 2010
