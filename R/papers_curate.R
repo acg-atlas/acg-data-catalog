@@ -4,7 +4,7 @@
 # excluded, only approved papers reach the site, excluded papers are never
 # re-queued, and the pipeline only appends, never overwrites.
 
-paper_fields <- c("id", "doi", "openalex_id", "review", "title", "year", "venue",
+paper_fields <- c("id", "doi", "openalex_id", "review", "featured", "title", "year", "venue",
                   "authors", "type", "language", "is_oa", "oa_url", "copa", "found_by",
                   "relevance", "relevance_reason", "sectors", "taxa", "themes",
                   "datasets", "added")
@@ -16,6 +16,7 @@ papers_header <- c(
   "# find papers; no WoS records are stored here. Items from COPA (ACG's",
   "# repository) without a DOI use COPA's metadata; `copa` is the handle of",
   "# their public COPA page.",
+  "# featured: true lists a paper under Featured papers on the home page.",
   "# sectors/taxa/themes/datasets: semicolon-separated.",
   ""
 )
@@ -24,9 +25,11 @@ conform_papers <- function(df) {
   for (f in setdiff(paper_fields, names(df))) df[[f]] <- NA
   df[paper_fields] |>
     dplyr::mutate(
-      dplyr::across(-c(year, is_oa), as.character),
+      dplyr::across(-c(year, is_oa, featured), as.character),
       year = suppressWarnings(as.integer(year)),
       is_oa = as.logical(is_oa) %in% TRUE,
+      # NA rather than FALSE, so only featured papers carry the field in the YAML
+      featured = ifelse(as.logical(featured) %in% TRUE, TRUE, NA),
       review = dplyr::coalesce(review, "pending")
     )
 }

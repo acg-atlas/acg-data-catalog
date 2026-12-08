@@ -44,7 +44,13 @@ htl.html`<div class="panels">
 ```{ojs}
 //| echo: false
 featured = catalog.filter(d => d.featured)
+featuredPapers = papers.filter(d => d.featured)
 newest = papers.slice().sort((a, b) => (b.year ?? 0) - (a.year ?? 0) || String(b.added).localeCompare(String(a.added))).slice(0, 5)
+paperCard = d => htl.html`
+  <div class="dataset-card paper-card">
+    <h4><a href="${paperLink(d)}" target="_blank" rel="noopener">${d.title}</a></h4>
+    <div class="dataset-meta">${split(d.authors).slice(0, 3).join("; ")}${split(d.authors).length > 3 ? " et al." : ""} · ${d.year ?? ""}${d.venue ? " · " + d.venue : ""}</div>
+  </div>`
 htl.html`<div class="home-lists">
 <div>
 <h2>${t.featured}</h2>
@@ -56,12 +62,9 @@ ${featured.length === 0 ? htl.html`<p>${t.none}</p>` : featured.map(d => htl.htm
   </div>`)}
 </div>
 <div>
+${featuredPapers.length ? htl.html`<h2>${t.featuredPapers}</h2>${featuredPapers.map(paperCard)}` : ""}
 <h2>${t.newestPapers}</h2>
-${newest.length === 0 ? htl.html`<p>${t.noPapers}</p>` : newest.map(d => htl.html`
-  <div class="dataset-card paper-card">
-    <h4><a href="${paperLink(d)}" target="_blank" rel="noopener">${d.title}</a></h4>
-    <div class="dataset-meta">${split(d.authors).slice(0, 3).join("; ")}${split(d.authors).length > 3 ? " et al." : ""} · ${d.year ?? ""}${d.venue ? " · " + d.venue : ""}</div>
-  </div>`)}
+${newest.length === 0 ? htl.html`<p>${t.noPapers}</p>` : newest.map(paperCard)}
 <p><a href="${root}${page(lang, "papers")}">${t.allPapersLink}</a></p>
 </div>
 </div>`
