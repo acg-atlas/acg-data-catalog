@@ -26,7 +26,7 @@ export const strings = {
     contributeTitle: "Know a dataset or paper we are missing?",
     contributeText: "Submit a dataset or suggest a paper. Every entry is reviewed before it appears.",
     contributeLink: "Contribute",
-    newestPapers: "Newest papers", allPapersLink: "See all papers →",
+    featuredPapers: "Featured papers", newestPapers: "Newest papers", allPapersLink: "See all papers →",
     // browse
     browseIntro: "Every approved dataset. Filter the table, then download exactly what you see, ready for a reference manager or spreadsheet.",
     filterTable: "Filter the table…", showing: "Showing {n} of {total}",
@@ -111,7 +111,7 @@ export const strings = {
     contributeTitle: "¿Conoce datos o publicaciones que nos faltan?",
     contributeText: "Envíe un conjunto de datos o sugiera una publicación. Cada entrada se revisa antes de publicarse.",
     contributeLink: "Contribuir",
-    newestPapers: "Publicaciones más recientes", allPapersLink: "Ver todas las publicaciones →",
+    featuredPapers: "Publicaciones destacadas", newestPapers: "Publicaciones más recientes", allPapersLink: "Ver todas las publicaciones →",
     browseIntro: "Todos los conjuntos de datos aprobados. Filtre la tabla y descargue exactamente lo que ve, listo para un gestor de referencias o una hoja de cálculo.",
     filterTable: "Filtrar la tabla…", showing: "Mostrando {n} de {total}",
     mapIntro: "Densidad de registros de ocurrencia de GBIF. Elija un conjunto de datos o escriba el nombre de un taxón para ver dónde caen sus registros. Las celdas de color vienen de GBIF y no se limitan al límite de ACG (delineado).",

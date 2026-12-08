@@ -4,6 +4,7 @@
 # find papers; no WoS records are stored here. Items from COPA (ACG's
 # repository) without a DOI use COPA's metadata; `copa` is the handle of
 # their public COPA page.
+# featured: true lists a paper under Featured papers on the home page.
 # sectors/taxa/themes/datasets: semicolon-separated.
 
 - id: 10.11646/zootaxa.5767.1.1
@@ -92883,7 +92884,7 @@
 - id: 10.1038/s41598-026-79937-6
   doi: 10.1038/s41598-026-79937-6
   openalex_id: W7235766478
-  review: excluded
+  review: approved
   title: Tropical stem efflux decreases under elevated canopy CO2 independent of dark
     leaf respiration
   year: 2026
@@ -92896,11 +92897,12 @@
   type: article
   language: en
   is_oa: true
-  oa_url: https://www.nature.com/articles/s41598-026-79937-6_reference.pdf
+  oa_url: https://www.nature.com/articles/s41598-026-79937-6
   found_by: openalex_fulltext
   relevance: check
-  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
-  sectors: ''
+  relevance_reason: 'approved by hand: same naturally elevated-CO2 site at Rincón
+    de la Vieja as 10.1111/gcb.71219; found by openalex_fulltext'
+  sectors: Rincón de la Vieja
   taxa: Plantae
   themes: Ecosystem processes
   added: '2026-11-23'
@@ -103106,6 +103108,7 @@
   doi: 10.1111/gcb.71219
   openalex_id: W7244556166
   review: approved
+  featured: true
   title: Leaf Photosynthetic, Structural, and Nutrient Trait Variation in Tropical
     Forest Trees Exposed to Long‐Term Naturally Elevated CO 2
   year: 2026
