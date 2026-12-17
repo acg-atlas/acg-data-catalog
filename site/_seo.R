@@ -42,12 +42,19 @@ inject("_site/en/index.html", website)
 cat_file <- "_site/data/catalog.json"
 if (file.exists(cat_file)) {
   ds <- jsonlite::read_json(cat_file)
+  # Named creators as people; with none listed (some GBIF datasets), the
+  # publishing organization, which is how GBIF itself credits such datasets.
+  creators_ld <- function(d) {
+    n <- trimws(strsplit(d$creators %||% "", ";")[[1]])
+    n <- n[nzchar(n)]
+    if (length(n)) return(lapply(n, function(x) list(`@type` = "Person", name = x)))
+    if (!is.null(d$publisher)) list(list(`@type` = "Organization", name = d$publisher))
+  }
   as_dataset <- function(d) {
     out <- list(`@type` = "Dataset", name = d$title,
                 url = if (!is.null(d$doi)) paste0("https://doi.org/", d$doi) else d$url,
                 identifier = if (!is.null(d$doi)) paste0("https://doi.org/", d$doi) else NULL,
-                creator = lapply(strsplit(d$creators %||% "", ";\\s*")[[1]],
-                                 function(n) list(`@type` = "Person", name = n)),
+                creator = creators_ld(d),
                 datePublished = if (!is.null(d$year)) as.character(d$year) else NULL,
                 publisher = if (!is.null(d$publisher)) list(`@type` = "Organization", name = d$publisher) else NULL,
                 license = d$license,
