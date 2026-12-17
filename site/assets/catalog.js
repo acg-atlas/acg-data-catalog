@@ -9,7 +9,7 @@ export const pageNames = {
   "papers-table": "publicaciones-tabla", findings: "hallazgos", contribute: "contribuir",
   about: "acerca-de", faq: "preguntas-frecuentes", privacy: "privacidad"
 };
-export const page = (lang, name) => (lang === "es" ? pageNames[name] : name) + ".html";
+export const page = (lang, name) => (lang === "es" ? pageNames[name] : name);
 
 export const split = x => (x || "").split(";").map(s => s.trim()).filter(Boolean);
 

@@ -117,3 +117,25 @@ writeLines(c(
   paste0("- [papers.json](", base, "data/papers.json): all included papers"),
   "- [Source code and curation decisions](https://github.com/acg-atlas/acg-data-catalog)"
 ), "_site/llms.txt", useBytes = TRUE)
+
+# clean internal links ------------------------------------------------------------
+# Quarto writes links between pages as "page.html", but Cloudflare serves each page
+# at "/page" and redirects the .html form, so every crawl found redirecting URLs
+# (Search Console: "Page with redirect"). Rewrite links to this site in every
+# rendered page to the clean form; links to other sites, files and anchors stay.
+clean_links <- function(file) {
+  html <- paste(readLines(file, encoding = "UTF-8", warn = FALSE), collapse = "\n")
+  rel <- "(?![a-zA-Z][a-zA-Z0-9+.-]*:|//|#)" # not another scheme, //host or #anchor
+  abs <- gsub(".", "\\.", base, fixed = TRUE) # base as a regex
+  end <- '(?=["#?])'                         # .html must end the path
+  out <- gsub(paste0('href="index\\.html', end), 'href="./', html, perl = TRUE)
+  out <- gsub(paste0('href="', rel, '([^"#?]*/)index\\.html', end), 'href="\\1', out, perl = TRUE)
+  out <- gsub(paste0('href="', abs, '((?:[^"#?]*/)?)index\\.html', end),
+              paste0('href="', base, "\\1"), out, perl = TRUE)
+  out <- gsub(paste0('href="', rel, '([^"#?]+)\\.html', end), 'href="\\1', out, perl = TRUE)
+  out <- gsub(paste0('href="', abs, '([^"#?]+)\\.html', end),
+              paste0('href="', base, "\\1"), out, perl = TRUE)
+  if (!identical(out, html)) writeLines(out, file, useBytes = TRUE)
+}
+invisible(lapply(list.files("_site", pattern = "\\.html$", recursive = TRUE,
+                            full.names = TRUE), clean_links))

@@ -52,7 +52,7 @@ var toEnglish = function (a) {
   var u = new URL(a.href, location.href);
   if (u.origin !== location.origin || u.hash === "#") return;
   var s = slug(u.pathname);
-  var target = s === "" ? "/en/" : esToEn[s] ? "/" + esToEn[s] + ".html" : null;
+  var target = s === "" ? "/en/" : esToEn[s] ? "/" + esToEn[s] : null;
   if (target) a.setAttribute("href", target + u.search + u.hash);
 };
 var fixNav = function () {
