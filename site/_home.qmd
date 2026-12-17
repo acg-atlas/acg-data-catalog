@@ -60,9 +60,9 @@ ${featured.length === 0 ? htl.html`<p>${t.none}</p>` : featured.map(d => htl.htm
     <div class="dataset-meta">${d.creators || ""} · ${d.year ?? ""} · ${d.publisher || ""}</div>
     ${(lang === "es" ? d.note_es : d.note_en) ? htl.html`<p class="mt-2 mb-0">${lang === "es" ? d.note_es : d.note_en}</p>` : ""}
   </div>`)}
+${featuredPapers.length ? htl.html`<h2>${t.featuredPapers}</h2>${featuredPapers.map(paperCard)}` : ""}
 </div>
 <div>
-${featuredPapers.length ? htl.html`<h2>${t.featuredPapers}</h2>${featuredPapers.map(paperCard)}` : ""}
 <h2>${t.newestPapers}</h2>
 ${newest.length === 0 ? htl.html`<p>${t.noPapers}</p>` : newest.map(paperCard)}
 <p><a href="${root}${page(lang, "papers")}">${t.allPapersLink}</a></p>
