@@ -6912,6 +6912,7 @@
   year: 2020
   publisher: Dryad
   url: https://doi.org/10.5061/dryad.h44j0zpg3
+  license: https://creativecommons.org/publicdomain/zero/1.0/legalcode
   resource_type: dataset
   source: submission
   relevance: check
@@ -6934,6 +6935,7 @@
   year: 2021
   publisher: Dryad
   url: https://doi.org/10.5061/dryad.ttdz08kzj
+  license: https://creativecommons.org/publicdomain/zero/1.0/legalcode
   resource_type: dataset
   source: submission
   relevance: check
@@ -6952,6 +6954,7 @@
   year: 2021
   publisher: Dryad
   url: https://doi.org/10.5061/dryad.2ngf1vhnr
+  license: https://creativecommons.org/publicdomain/zero/1.0/legalcode
   resource_type: dataset
   source: submission
   relevance: check
@@ -6971,6 +6974,7 @@
   year: 2021
   publisher: Dryad
   url: https://doi.org/10.5061/dryad.v15dv41vf
+  license: https://creativecommons.org/publicdomain/zero/1.0/legalcode
   resource_type: dataset
   source: submission
   relevance: check
@@ -6988,6 +6992,7 @@
   year: 2023
   publisher: Dryad
   url: https://doi.org/10.25338/b80642
+  license: https://creativecommons.org/publicdomain/zero/1.0/legalcode
   resource_type: dataset
   source: submission
   relevance: check
