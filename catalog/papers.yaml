@@ -106299,7 +106299,7 @@
 - id: 10.5281/zenodo.15924552
   doi: 10.5281/zenodo.15924552
   openalex_id: W2519557421
-  review: pending
+  review: excluded
   title: DINÁMICA DE CRECIMIENTO DE LAS ESPECIES LEÑOSAS EN UNA PARCELA PERMANENTE
     DE BOSQUE SECO EN LOJA, ECUADOR
   year: 2016
@@ -107867,7 +107867,7 @@
 - id: 10.3897/bdj.14.e170433
   doi: 10.3897/bdj.14.e170433
   openalex_id: W7252573292
-  review: pending
+  review: approved
   title: 'The genus Lespesia Robineau-Desvoidy (Diptera, Tachinidae) in Mesoamerica:
     79 new species from Area de Conservación Guanacaste in Northwestern Costa Rica
     and a regional identification key'
@@ -107889,7 +107889,7 @@
 - id: 10.59350/qkfa1-3ep51
   doi: 10.59350/qkfa1-3ep51
   openalex_id: W7252724599
-  review: pending
+  review: approved
   title: 'Hidden in Plain Sight: 79 New Parasitoid Flies in Costa Rica''s Tropical
     Forests'
   year: 2026
@@ -107909,7 +107909,7 @@
 - id: 10.1016/j.anbehav.2026.123800
   doi: 10.1016/j.anbehav.2026.123800
   openalex_id: W7252826418
-  review: pending
+  review: approved
   title: 'Group member loss in wild spider monkeys: insights from a multiplex network
     approach'
   year: 2026
