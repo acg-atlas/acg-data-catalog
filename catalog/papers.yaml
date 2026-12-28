@@ -107878,6 +107878,7 @@
   language: en
   is_oa: true
   oa_url: https://bdj.pensoft.net/article/170433/download/pdf/
+  copa: 11606/2497
   found_by: openalex_core; openalex_fulltext
   relevance: likely
   relevance_reason: names Area de Conservacion Guanacaste; found by openalex_core;
@@ -108241,4 +108242,432 @@
   taxa: Lepidoptera; Hymenoptera
   themes: Species interactions
   added: '2026-12-21'
+- id: 10.15517/6d8cga23
+  doi: 10.15517/6d8cga23
+  openalex_id: W7254165895
+  review: pending
+  title: Advances on Hydrozoa inventory within Área de Conservación Guanacaste, Costa
+    Rica
+  year: 2026
+  venue: Revista de Biología Tropical
+  authors: Carolina Sheridan-Rodríguez
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://revistas.ucr.ac.cr/index.php/rrbt/article/download/17608/30741
+  found_by: openalex_core; openalex_fulltext
+  relevance: likely
+  relevance_reason: names Area de Conservacion Guanacaste; found by openalex_core;
+    openalex_fulltext
+  sectors: ''
+  taxa: Cnidaria
+  themes: Taxonomy & systematics; Populations & communities; Conservation, management
+    & people
+  added: '2026-12-28'
+- id: W59791412
+  openalex_id: W59791412
+  review: pending
+  title: 'El Ano Nuevo en Costa Rica: A Thematic Unit.'
+  year: 1995
+  venue: ERIC (Education Resources Information Center)
+  authors: Jennie Frazier; Maritza Sloan
+  type: other
+  language: en
+  is_oa: false
+  found_by: openalex_core
+  relevance: likely
+  relevance_reason: sector Maritza; found by openalex_core
+  sectors: Maritza
+  themes: Populations & communities
+  added: '2026-12-28'
+- id: 10.1093/beheco/arag163
+  doi: 10.1093/beheco/arag163
+  openalex_id: W7155561691
+  review: pending
+  title: Longitudinal urinary chemistry associated with dominance rank changes in
+    wild male capuchins
+  year: 2026
+  venue: Behavioral Ecology
+  authors: Alice C. Poirier; Nelle K. Kulick; Megan Petersdorf; Marlen Kücklich; Suheidy
+    Romero Morales; B. Weiß; Claudia Wiesner; Nicholas Chapoy; Wendy Téllez Arias;
+    Anja Widdig; Jacinta C. Beehner; Amanda Dawn Melin; Katharine M. Jack
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://academic.oup.com/beheco/advance-article-pdf/doi/10.1093/beheco/arag163/75436311/arag163.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Mammalia
+  themes: Natural history & behavior
+  added: '2026-12-28'
+- id: 10.1093/jisesa/ieag143
+  doi: 10.1093/jisesa/ieag143
+  openalex_id: W7254012047
+  review: excluded
+  title: 'Host associations of Chilean Tachinidae (Diptera): an updated catalog and
+    network perspective on host use'
+  year: 2026
+  venue: Journal of Insect Science
+  authors: Christian Raúl González; Rodrigo M. Barahona‐Segovia
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://academic.oup.com/jinsectscience/article-pdf/26/6/ieag143/75307077/ieag143.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Diptera
+  themes: Taxonomy & systematics; Species interactions; Populations & communities
+  added: '2026-12-28'
+- id: 10.51359/2179-7501.2026.272739
+  doi: 10.51359/2179-7501.2026.272739
+  openalex_id: W7253899942
+  review: pending
+  title: 'Entre redes de pesca y redes comunitarias: organización local y turismo
+    en Cuajiniquil de La Cruz, Costa Rica'
+  year: 2026
+  venue: Revista de Estudos AntiUtilitaristas e PosColoniais
+  authors: Gustavo Adolfo Jiménez Barboza
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://periodicos.ufpe.br/revistas/realis/article/download/272739/53752
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: sector Cuajiniquil; found by openalex_fulltext
+  sectors: Marino
+  themes: Conservation, management & people
+  added: '2026-12-28'
+- id: 10.15517/8thsde09
+  doi: 10.15517/8thsde09
+  openalex_id: W7253857867
+  review: pending
+  title: 'Inserción laboral y exclusión social de mujeres jóvenes: factores personales
+    y contextuales en el Programa Girasoles, Santa Cruz, Guanacaste'
+  year: 2026
+  venue: Estudios
+  authors: Luis Arturo Castellón Zelaya; Mercedes Hidalgo Bravo
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://revistas.ucr.ac.cr/index.php/restudios/article/download/7989/30726
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  themes: Natural history & behavior; Conservation, management & people
+  added: '2026-12-28'
+- id: W7254091859
+  openalex_id: W7254091859
+  review: excluded
+  title: 'Using cross-entropy as a volcanic precursor: The case study of the 2021
+    Tajogaite eruption (La Palma, Spain)'
+  year: 2025
+  venue: Institutional Repository of the University of Granada (University of Granada)
+  authors: Aarón Álvarez Hernández; Luca D’Auria; Rubén García Hernández; David Martínez
+    van Dorth; Víctor Ortega Ramos; Germán D. Padilla Hernández; Pablo Rey Devesa;
+    Janire Prudencio Soñora; Manuel Marcelino Titos Luzón; Jesus Ibanez; María del
+    Carmen Benítez Ortuzar; Nemesio M. Pérez
+  type: conference-paper
+  language: en
+  is_oa: true
+  oa_url: https://sa2025.iavceivolcano.org/content/uploads/sites/17/2025/06/presentationschedule_20june2025.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  themes: Geology & volcanology
+  added: '2026-12-28'
+- id: W7111686645
+  openalex_id: W7111686645
+  review: excluded
+  title: Specific strategies for ensuring data quality in the quantitative determination
+    of REE in sediments
+  year: 2025
+  venue: IRIS UniPA (University of Palermo)
+  authors: Fabietti Ylenia; Marcella Barbera; Saiano Filippo; Sarà Gianluca; Piazzese
+    Daniela
+  type: conference-paper
+  language: en
+  is_oa: true
+  oa_url: https://iris.unipa.it/bitstream/10447/690013/2/book%20of%20abstract_BarberaM_Poster_WRI2025%20_ridimesinoato.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  themes: Species interactions; Geology & volcanology
+  added: '2026-12-28'
+- id: W7254083488
+  openalex_id: W7254083488
+  review: excluded
+  title: Introducción. Entre lo local y global en Centoamérica y el Caribe. Un acercamiento
+    epistemológico
+  year: 2019
+  venue: ReIn UW (University of Warsaw)
+  authors: Katarzyna Dembicz
+  type: review
+  language: es
+  is_oa: true
+  oa_url: http://www.ariadnaediciones.cl/images/pdf/LaMetropoliDeSimonBolivar.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  themes: Conservation, management & people
+  added: '2026-12-28'
+- id: W7254032498
+  openalex_id: W7254032498
+  review: pending
+  title: 'Discourses and Development Dilemmas of Central American Local Communities:
+    Research Project Presentation'
+  year: 2019
+  venue: ReIn UW (University of Warsaw)
+  authors: Katarzyna Dembicz
+  type: review
+  language: en
+  is_oa: true
+  oa_url: https://library.oapen.org/bitstream/handle/20.500.12657/23475/11.pdf?sequence=1
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  themes: Populations & communities; Conservation, management & people
+  added: '2026-12-28'
+- id: 10.1007/s00445-019-1331-8
+  doi: 10.1007/s00445-019-1331-8
+  openalex_id: W2986671747
+  review: pending
+  title: 'The crater lake of Ilamatepec (Santa Ana) volcano, El Salvador: insights
+    into lake gas composition and implications for monitoring'
+  year: 2019
+  venue: Bulletin of Volcanology
+  authors: Nathalie Hasselle; Francisco Montalvo; Dmitri Rouwet; Angélo Battaglia;
+    Marcello Bitetto; Demetrio Escobar; Eduardo Gutiérrez; Jacqueline Rivera; Mirian
+    Villalobos; Raffaello Cioni; J. Maarten de Moor; Tobias P. Fischer; Alessandro
+    Aiuppa
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://iris.unipa.it/bitstream/10447/385728/5/445_2019_1331_Author_proof.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  themes: Geology & volcanology
+  added: '2026-12-28'
+- id: 10.15517/rbt.v1i2.15355
+  doi: 10.15517/rbt.v1i2.15355
+  openalex_id: W2144529845
+  review: pending
+  title: Distribution, ecology, life history, genetic variation, and risk of extinction
+    of nonhuman primates from Costa Rica
+  year: 2014
+  venue: Revista de Biología Tropical
+  authors: María E. Zaldívar; Óscar J. Rocha; Kenneth E. Glander; Gabriel Aguilar;
+    Ana S Huertas; Rónald Sánchez; Grace Wong
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://doi.org/10.15517/rbt.v1i2.15355
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Mammalia
+  themes: Evolution & genetics; Populations & communities; Conservation, management
+    & people
+  added: '2026-12-28'
+- id: W2771347935
+  openalex_id: W2771347935
+  review: pending
+  title: Nuevo registro de planta hospedera para Phocides pigmalion batabano (Lepidoptera,
+    Hesperiidae, Eudaminae) / New host plant record for Phocides pigmalion batabano
+    (Lepidoptera, Hesperiidae, Eudaminae)
+  year: 2013
+  venue: Revista Cubana de Ciencias Biológicas
+  authors: Rayner Núñez Águila
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://revistas.uh.cu/rccb/article/download/1911/1694
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Lepidoptera; Plantae
+  themes: Taxonomy & systematics; Species interactions
+  added: '2026-12-28'
+- id: 10.5102/rdi.v9i4.2312
+  doi: 10.5102/rdi.v9i4.2312
+  openalex_id: W1509200844
+  review: excluded
+  title: 'Texto integral do v.9, n.4 (Número Especial: Internacionalização do Direito)'
+  year: 2013
+  venue: Revista de Direito Internacional
+  authors: Responsável
+  type: article
+  language: pt
+  is_oa: true
+  oa_url: https://publicacoesacademicas.uniceub.br/rdi/article/download/2312/pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  added: '2026-12-28'
+- id: W1643107284
+  openalex_id: W1643107284
+  review: pending
+  title: Floristic composition and structure of a premontane moist forest in Central
+    Valley of Costa Rica
+  year: 2001
+  venue: LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones
+    Científicas)
+  authors: Alfredo Cascante‐Marín; A Estrada
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://revistas.ucr.ac.cr/index.php/rbt/article/download/16873/16352
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: found by openalex_fulltext
+  sectors: ''
+  taxa: Plantae
+  themes: Populations & communities
+  added: '2026-12-28'
+- id: W2131580997
+  openalex_id: W2131580997
+  review: excluded
+  title: 'REMOCIÓN DE SEMILLAS DE CHILCO (Henriettella fissanthera) EN EL PARQUE TINIGUA:
+    FACTORES QUE INFLUYEN EN EL TIEMPO DE VISITA'
+  year: 2001
+  venue: Universitas Scientiarum
+  authors: Pablo R. Stevenson; María Clara Castellanos; M. Sofía Agudelo; Mabel Adriana
+    Suescún
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://revistas.javeriana.edu.co/index.php/scientarium/article/download/4827/3707
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  taxa: Plantae
+  themes: Species interactions
+  added: '2026-12-28'
+- id: W7209006534
+  openalex_id: W7209006534
+  review: excluded
+  title: Volume 4 Number 1, Fall 1991
+  year: 1991
+  venue: Florida International University Digital Commons (Florida International University)
+  authors: ''
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://digitalscholarship.fiu.edu/record/19522/files/FI13060809.pdf
+  found_by: openalex_fulltext
+  relevance: check
+  relevance_reason: 'auto-excluded: no ACG place, region or author; found by openalex_fulltext'
+  sectors: ''
+  themes: Natural history & behavior
+  added: '2026-12-28'
+- id: 10.11646/zootaxa.3120.1.2
+  doi: 10.11646/zootaxa.3120.1.2
+  openalex_id: W2286560182
+  review: approved
+  title: A new species of anole related to Anolis altae from Volcán Tenorio, Costa
+    Rica (Reptilia, Squamata, Polychrotidae)
+  year: 2011
+  venue: Zootaxa
+  authors: Günther Köhler
+  type: article
+  language: en
+  is_oa: false
+  found_by: copa
+  relevance: likely
+  relevance_reason: in COPA (ACG's repository)
+  sectors: ''
+  taxa: Reptilia
+  themes: Taxonomy & systematics; Geology & volcanology
+  added: '2026-12-28'
+- id: 10.1126/science.310.5745.41
+  doi: 10.1126/science.310.5745.41
+  openalex_id: W1583852144
+  review: approved
+  title: Premier Latin American Institute Loses Grants, Ponders Future
+  year: 2005
+  venue: Science
+  authors: Erik Stokstad
+  type: article
+  language: en
+  is_oa: false
+  found_by: copa
+  relevance: likely
+  relevance_reason: in COPA (ACG's repository)
+  sectors: ''
+  themes: Taxonomy & systematics
+  added: '2026-12-28'
+- id: 10.15359/rca.51-2.10
+  doi: 10.15359/rca.51-2.10
+  openalex_id: W2731117407
+  review: approved
+  title: 'Leslie R. Holdridge: Un botánico que vio muy lejos'
+  year: 2017
+  venue: Revista de Ciencias Ambientales
+  authors: Luko Hilje; Humberto Jiménez Saa
+  type: article
+  language: es
+  is_oa: true
+  oa_url: https://doi.org/10.15359/rca.51-2.10
+  found_by: copa
+  relevance: likely
+  relevance_reason: in COPA (ACG's repository)
+  sectors: ''
+  taxa: Plantae
+  themes: Conservation, management & people
+  added: '2026-12-28'
+- id: 10.1038/s41598-017-14434-5
+  doi: 10.1038/s41598-017-14434-5
+  openalex_id: W2766787906
+  review: approved
+  title: Bat songs as acoustic beacons - male territorial songs attract dispersing
+    females
+  year: 2017
+  venue: Scientific Reports
+  authors: Mirjam Knörnschild; Simone Blüml; Patrick Steidl; Maria Eckenweber; Martina
+    Nagy
+  type: article
+  language: en
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41598-017-14434-5.pdf
+  found_by: copa
+  relevance: likely
+  relevance_reason: in COPA (ACG's repository)
+  sectors: ''
+  taxa: Mammalia
+  themes: Natural history & behavior
+  added: '2026-12-28'
+- id: 10.22201/ib.20078706e.2012.4.1276
+  doi: 10.22201/ib.20078706e.2012.4.1276
+  openalex_id: W4233775146
+  review: approved
+  title: Registros de sanguijuelas de Costa Rica y clave para la identificación de
+    las especies con redescripción de Cylicobdella costaricae
+  year: 2015
+  venue: Revista Mexicana de Biodiversidad
+  authors: Alejandro Francisco Oceguera-Figueroa
+  type: article
+  language: es
+  is_oa: true
+  oa_url: http://www.revista.ib.unam.mx/index.php/bio/article/download/1276/1787
+  found_by: copa
+  relevance: likely
+  relevance_reason: in COPA (ACG's repository)
+  sectors: ''
+  taxa: Annelida; Plantae
+  themes: Taxonomy & systematics
+  added: '2026-12-28'
 
