@@ -7201,4 +7201,117 @@
   relevance_reason: 179 GBIF records inside ACG
   sectors: ''
   added: '2026-12-21'
+- id: 10.5519/qd.s0z6cc70
+  doi: 10.5519/qd.s0z6cc70
+  review: pending
+  featured: false
+  category: dataset
+  title: Natural History Museum (London) Collection Specimens
+  creators: The Natural History Museum, London
+  year: 2026
+  publisher: Natural History Museum
+  url: https://www.gbif.org/dataset/7e380070-f762-11e1-a439-00145eb45e9a
+  license: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+  resource_type: Dataset/OCCURRENCE
+  source: gbif
+  acg_records: 179
+  relevance: likely
+  relevance_reason: 179 GBIF records inside ACG
+  sectors: ''
+  added: '2026-12-28'
+- id: 10.48580/d3972
+  doi: 10.48580/d3972
+  review: pending
+  featured: false
+  category: taxonomic treatment
+  title: 'Complex diversity in a mainly tropical group of ant parasitoids: Revision
+    of the Orasema stramineipes species group (Hymenoptera: Chalcidoidea: Eucharitidae)'
+  creators: Roger A. Burks
+  year: 2026
+  publisher: Plazi.org taxonomic treatments database
+  url: https://www.gbif.org/dataset/d89af63d-c093-4908-bd61-2b26133bb7d6
+  license: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+  resource_type: Dataset/CHECKLIST
+  source: gbif
+  acg_records: 76
+  relevance: check
+  relevance_reason: 76 GBIF records inside ACG
+  sectors: ''
+  added: '2026-12-28'
+- id: 10.48580/d59x
+  doi: 10.48580/d59x
+  review: pending
+  featured: false
+  category: taxonomic treatment
+  title: 'New species in Rejectaria Guenée (Lepidoptera: Erebidae: Herminiinae) with
+    a focus on the Cyclanthaceae-feeders'
+  creators: Paul Z. Goldstein
+  year: 2026
+  publisher: Plazi.org taxonomic treatments database
+  url: https://www.gbif.org/dataset/d0d630ed-8ffb-4488-b54c-8da7382a996e
+  license: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+  resource_type: Dataset/CHECKLIST
+  source: gbif
+  acg_records: 62
+  relevance: check
+  relevance_reason: 62 GBIF records inside ACG
+  sectors: ''
+  added: '2026-12-28'
+- id: 10.48580/d5w65
+  doi: 10.48580/d5w65
+  review: pending
+  featured: false
+  category: taxonomic treatment
+  title: 'Revision of carpenter bees of the subgenus Neoxylocopa Michener (Hymenoptera:
+    Apidae) from Mexico and Mesoamerica'
+  creators: Jorge A. Mérida-Rivas
+  year: 2026
+  publisher: Plazi.org taxonomic treatments database
+  url: https://www.gbif.org/dataset/2ea92794-0848-464f-b082-5dc820088547
+  license: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+  resource_type: Dataset/CHECKLIST
+  source: gbif
+  acg_records: 29
+  relevance: check
+  relevance_reason: 29 GBIF records inside ACG
+  sectors: ''
+  added: '2026-12-28'
+- id: 10.48580/dfbq
+  doi: 10.48580/dfbq
+  review: pending
+  featured: false
+  category: taxonomic treatment
+  title: 'New species of Orasema (Hymenoptera: Eucharitidae) from Central and South
+    America'
+  creators: John M. Heraty
+  year: 2025
+  publisher: Plazi.org taxonomic treatments database
+  url: https://www.gbif.org/dataset/69cdc9dc-3d8a-4d67-b230-09e1c3207af2
+  license: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+  resource_type: Dataset/CHECKLIST
+  source: gbif
+  acg_records: 20
+  relevance: check
+  relevance_reason: 20 GBIF records inside ACG
+  sectors: ''
+  added: '2026-12-28'
+- id: 10.48580/d46yv
+  doi: 10.48580/d46yv
+  review: pending
+  featured: false
+  category: taxonomic treatment
+  title: 'A taxonomic review of the genus Azteca (Hymenoptera: Formicidae) in Costa
+    Rica and a global revision of the aurita group.'
+  creators: J. T. Longino
+  year: 2026
+  publisher: Plazi.org taxonomic treatments database
+  url: https://www.gbif.org/dataset/21d21894-7003-4d6d-882b-5322ea07968d
+  license: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+  resource_type: Dataset/CHECKLIST
+  source: gbif
+  acg_records: 18
+  relevance: check
+  relevance_reason: 18 GBIF records inside ACG
+  sectors: ''
+  added: '2026-12-28'
 
